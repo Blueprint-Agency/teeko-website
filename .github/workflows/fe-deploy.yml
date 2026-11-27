@@ -51,7 +51,7 @@ jobs:
           oauth-client-id: ${{ secrets.TS_OAUTH_CLIENT_ID }}
           oauth-secret: ${{ secrets.TS_OAUTH_SECRET }}
           tags: tag:ci
-          ping: ${{ github.ref_name == 'main' && vars.VPS2_TAILSCALE_HOST || vars.VPS1_TAILSCALE_HOST }}
+          ping: ${{ github.ref_name == 'main' && vars.VPS3_TAILSCALE_HOST || vars.VPS1_TAILSCALE_HOST }}
 
       - name: Setup SSH
         run: |
@@ -67,7 +67,7 @@ jobs:
       - name: Deploy to VPS
         run: |
           ssh -i ~/.ssh/id_deploy -o StrictHostKeyChecking=accept-new -o ConnectTimeout=90 \
-            "deploy@${{ github.ref_name == 'main' && vars.VPS2_TAILSCALE_HOST || vars.VPS1_TAILSCALE_HOST }}" \
+            "deploy@${{ github.ref_name == 'main' && vars.VPS3_TAILSCALE_HOST || vars.VPS1_TAILSCALE_HOST }}" \
             'umask 077; f=$(mktemp); cat > "$f" && bash "$f"; rc=$?; rm -f "$f"; exit $rc' <<'REMOTE'
             {
               echo "BACKEND_URL=http://backend-site:3000"
