@@ -60,6 +60,11 @@ whether or not the translated keyword has measured volume**, and each language's
 and primary keyword use that language's highest-volume variant, never a literal translation.
 How the three versions are built and linked is in "Multilingual" below.
 
+Every scheduled piece gets two checks, both in
+[`be/content/blog/README.md`](be/content/blog/README.md): read the results page for its
+keyword in each language before writing, and have a fresh session review it on staging before
+the merge to `main`.
+
 ## Reference docs
 
 | File | Holds |
