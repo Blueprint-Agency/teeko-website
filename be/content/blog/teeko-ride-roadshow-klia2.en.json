@@ -78,7 +78,7 @@
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Teeko is the friendly robot behind Teeko Ride, with yellow eyes, a big smile and a new outfit for every trip. The same Teeko answers your travel questions in the app. Come down to Level 1 and say hello.</p>"
+      "content": "<p>Teeko is the friendly robot behind Teeko Ride, with yellow eyes and a big smile. The same Teeko answers your travel questions in the app. Come down to Level 1 and say hello.</p>"
     },
     {
       "blockType": "h2",
@@ -92,7 +92,7 @@
       "blockType": "cta",
       "content": {
         "heading": "Taking the bus or a taxi instead?",
-        "subheading": "ttklia.com sells bus seats and airport taxis from the KLIA2 Transportation Hub, on the same floor as the roadshow. Book before you land and keep the ticket on your phone.",
+        "subheading": "ttklia.com sells bus seats from the KLIA2 Transportation Hub, on the same floor as the roadshow, and airport taxis that meet you in the arrival hall. Book before you land and keep the ticket on your phone.",
         "buttonText": "See rides from KLIA2",
         "url": "https://ttklia.com/guide/how-to-get-from-klia2?utm_source=teeko&utm_medium=blog&utm_campaign=teeko_ride_roadshow_klia2&utm_content=en"
       }
