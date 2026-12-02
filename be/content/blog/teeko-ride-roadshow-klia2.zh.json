@@ -12,7 +12,7 @@
   "contentBlocks": [
     {
       "blockType": "paragraph",
-      "content": "<p>2026年12月7日至13日，Teeko Ride来到KLIA2。路演地点在KLIA第二航站楼交通枢纽（Transportation Hub）的Gateway@klia2 Level 1。来见我们的吉祥物Teeko，下载App，领取两项路演优惠：前100名新用户第二趟车程享半价，每位新注册用户下一趟车程再享5%折扣。</p>"
+      "content": "<p>2026年12月7日至13日，Teeko Ride来到KLIA2。路演地点在KLIA第二航站楼交通枢纽（Transportation Hub）的Gateway@klia2 Level 1。来见我们的吉祥物Teeko，下载App，领取两项路演优惠：前100名新用户第二趟车程享半价，每位新注册用户下一趟车程享5%折扣。</p>"
     },
     {
       "blockType": "h2",
@@ -82,7 +82,7 @@
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Teeko是Teeko Ride的小机器人，黄色眼睛，笑容满面，每趟旅程换一套衣服。App里回答你旅行问题的也是Teeko。到Level 1来跟Teeko打个招呼吧。</p>"
+      "content": "<p>Teeko是Teeko Ride的小机器人，黄色眼睛，笑容满面。App里回答你旅行问题的也是Teeko。到Level 1来跟Teeko打个招呼吧。</p>"
     },
     {
       "blockType": "h2",
@@ -96,7 +96,7 @@
       "blockType": "cta",
       "content": {
         "heading": "想搭巴士或德士？",
-        "subheading": "ttklia.com出售KLIA2交通枢纽出发的巴士票和机场德士，和路演在同一层。落地前订好，车票直接存在手机里。",
+        "subheading": "ttklia.com出售KLIA2交通枢纽出发的巴士票，和路演在同一层；也可以订在入境大厅接你的机场德士。落地前订好，车票直接存在手机里。",
         "buttonText": "查看KLIA2出发的车程",
         "url": "https://ttklia.com/guide/how-to-get-from-klia2?utm_source=teeko&utm_medium=blog&utm_campaign=teeko_ride_roadshow_klia2&utm_content=zh"
       }
