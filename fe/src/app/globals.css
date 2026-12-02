@@ -267,3 +267,10 @@
 .modal-content {
   animation: modal-scale-in 0.25s ease-out forwards;
 }
+
+/* In-page links (the hero's "Start exploring") glide instead of jumping. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

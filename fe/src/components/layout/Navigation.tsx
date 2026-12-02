@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Menu, X, Sparkles, User as UserIcon } from "lucide-react";
+import { Menu, X, Sparkles, User as UserIcon, ArrowUpRight } from "lucide-react";
 import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { ThemeSwitch } from "../shared/ThemeSwitch";
@@ -47,6 +47,11 @@ export function Navigation({
     }, []);
 
     const menuItems = MAIN_MENU;
+    // The page the visitor is on, for the underline. Home matches only itself;
+    // a section also matches its detail pages (/blog/some-post under Blog).
+    const currentPath = stripLocale(pathname ?? "/");
+    const isActive = (href: string) =>
+        href === "/" ? currentPath === "/" : currentPath === href || currentPath.startsWith(`${href}/`);
 
     return (
         <nav
@@ -74,7 +79,7 @@ export function Navigation({
                     </Link>
 
                     {/* Center Menu - Desktop */}
-                    <div className="hidden md:flex items-center gap-1">
+                    <div className="hidden lg:flex items-center gap-1">
                         {menuItems.map((item) => (
                             item.external ? (
                                 <a
@@ -82,22 +87,30 @@ export function Navigation({
                                     href={item.href}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className={`px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 ${item.special
-                                        ? "bg-primary-500/10 dark:bg-primary-500/20 text-primary-600 dark:text-primary-400 border border-primary-500/20 hover:bg-primary-500/20 dark:hover:bg-primary-500/30 backdrop-blur-sm shadow-sm hover:shadow-primary-500/20 ring-1 ring-primary-500/10 hover:ring-primary-500/30"
+                                    className={`inline-flex items-center gap-1 whitespace-nowrap px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 ${item.special
+                                        // An outlined button with an arrow: an action that leaves the
+                                        // site, not a "you are here" marker (designer feedback, Dec 2026).
+                                        ? `border border-primary-500 hover:bg-primary-500 hover:text-white ${isScrolled
+                                            ? "text-primary-600 dark:text-primary-400"
+                                            : "text-white bg-black/20 backdrop-blur-sm"}`
                                         : isScrolled
                                             ? "text-gray-700 dark:text-gray-300 hover:text-red-500 dark:hover:text-red-400 hover:bg-[var(--background-alt)]"
                                             : "text-white/90 hover:text-white hover:bg-white/10"
                                         }`}
                                 >
                                     {dict.common.nav[item.labelKey]}
+                                    {item.special && <ArrowUpRight className="w-3.5 h-3.5" aria-hidden />}
                                 </a>
                             ) : (
                                 <Link
                                     key={item.href}
                                     href={localePath(item.href)}
-                                    className={`px-4 py-2 text-sm font-medium rounded-lg transition-colors ${isScrolled
-                                        ? "text-gray-700 dark:text-gray-300 hover:text-red-500 dark:hover:text-red-400 hover:bg-[var(--background-alt)]"
-                                        : "text-white/90 hover:text-white hover:bg-white/10"
+                                    aria-current={isActive(item.href) ? "page" : undefined}
+                                    className={`relative whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-colors ${isActive(item.href)
+                                        ? `after:absolute after:left-4 after:right-4 after:bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary-500 ${isScrolled ? "text-gray-900 dark:text-white" : "text-white"}`
+                                        : isScrolled
+                                            ? "text-gray-700 dark:text-gray-300 hover:text-red-500 dark:hover:text-red-400 hover:bg-[var(--background-alt)]"
+                                            : "text-white/90 hover:text-white hover:bg-white/10"
                                         }`}
                                 >
                                     {dict.common.nav[item.labelKey]}
@@ -126,7 +139,7 @@ export function Navigation({
                         ) : (
                             <Link
                                 href={localePath("/auth/login")}
-                                className="hidden sm:inline-flex items-center px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-[13px] font-semibold rounded-full transition-colors shadow-sm"
+                                className="hidden sm:inline-flex items-center whitespace-nowrap px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-[13px] font-semibold rounded-full transition-colors shadow-sm"
                             >
                                 {dict.common.nav.signIn}
                             </Link>
@@ -136,7 +149,7 @@ export function Navigation({
                             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
                             aria-label={dict.common.nav.toggleMenu}
                             aria-expanded={mobileMenuOpen}
-                            className={`md:hidden p-2 rounded-lg transition-colors ${isScrolled
+                            className={`lg:hidden p-2 rounded-lg transition-colors ${isScrolled
                                 ? "hover:bg-gray-100 dark:hover:bg-gray-800"
                                 : "hover:bg-white/10"
                                 }`}
@@ -153,7 +166,7 @@ export function Navigation({
 
             {/* Mobile Menu - Fixed overlay */}
             {mobileMenuOpen && (
-                <div className="md:hidden fixed inset-0 top-14 z-40">
+                <div className="lg:hidden fixed inset-0 top-14 z-40">
                     {/* Backdrop */}
                     <div
                         className="absolute inset-0 bg-black/60 backdrop-blur-sm"
@@ -170,19 +183,24 @@ export function Navigation({
                                         href={item.href}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className={`block px-4 py-3 text-base font-medium rounded-xl transition-colors ${item.special
-                                            ? "bg-primary-500/10 text-primary-600 border border-primary-500/20"
+                                        className={`flex items-center gap-1.5 px-4 py-3 text-base font-medium rounded-xl transition-colors ${item.special
+                                            ? "text-primary-600 dark:text-primary-400 border border-primary-500"
                                             : "text-[var(--foreground)] hover:bg-[var(--background-alt)]"
                                             }`}
                                         onClick={() => setMobileMenuOpen(false)}
                                     >
                                         {dict.common.nav[item.labelKey]}
+                                        {item.special && <ArrowUpRight className="w-4 h-4" aria-hidden />}
                                     </a>
                                 ) : (
                                     <Link
                                         key={item.href}
                                         href={localePath(item.href)}
-                                        className="block px-4 py-3 text-base font-medium text-[var(--foreground)] hover:bg-[var(--background-alt)] rounded-xl transition-colors"
+                                        aria-current={isActive(item.href) ? "page" : undefined}
+                                        className={`block px-4 py-3 text-base font-medium text-[var(--foreground)] rounded-xl transition-colors ${isActive(item.href)
+                                            ? "bg-[var(--background-alt)] border-l-2 border-primary-500"
+                                            : "hover:bg-[var(--background-alt)]"
+                                            }`}
                                         onClick={() => setMobileMenuOpen(false)}
                                     >
                                         {dict.common.nav[item.labelKey]}

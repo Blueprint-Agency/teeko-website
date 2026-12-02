@@ -1,10 +1,22 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useRouter } from "next/navigation";
-import { HERO_STATS } from "@/lib/business";
-import { useDict, useLocalePath } from "@/components/providers/LocaleProvider";
+import type { MouseEvent } from "react";
+import { ArrowRight, Smartphone } from "lucide-react";
+import { HERO_STATS, TEEKO_RIDE_APP_STORE_URL, TEEKO_RIDE_PLAY_URL } from "@/lib/business";
+import { useDict } from "@/components/providers/LocaleProvider";
 import { fmt } from "@/lib/i18n";
+
+/** "Get the app" on a phone goes straight to its store; otherwise the link scrolls. */
+function openStoreOnPhone(e: MouseEvent<HTMLAnchorElement>) {
+    const ua = navigator.userAgent;
+    // iPadOS reports itself as a Mac; touch support tells them apart.
+    const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+    const store = ios ? TEEKO_RIDE_APP_STORE_URL : /Android/i.test(ua) ? TEEKO_RIDE_PLAY_URL : null;
+    if (!store) return;
+    e.preventDefault();
+    window.location.href = store;
+}
 
 const heroImages = [
     "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80",
@@ -16,9 +28,7 @@ const heroImages = [
 
 export function HeroSection() {
     const [currentImageIndex, setCurrentImageIndex] = useState(0);
-    const router = useRouter();
     const dict = useDict();
-    const localePath = useLocalePath();
     const t = dict.home.hero;
     const statLabels: Record<string, string> = t.stats;
 
@@ -59,19 +69,25 @@ export function HeroSection() {
                     {t.subtitle}
                 </p>
 
-                {/* CTA Button */}
-                <div className="flex justify-center mb-12">
-                    <button
-                        onClick={() => router.push(localePath("/travel-sim-malaysia"))}
-                        className="group relative px-8 py-5 bg-primary-500 hover:bg-primary-600 text-white text-lg font-bold rounded-full transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-primary-500/40"
+                {/* CTAs: scroll to the Explore cards, or get Teeko Ride. On a phone
+                    "Get the app" opens that phone's store; elsewhere it scrolls to the
+                    Teeko Ride section, which has both store badges. */}
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-12">
+                    <a
+                        href="#explore"
+                        className="inline-flex items-center gap-2 px-7 py-4 bg-primary-500 hover:bg-primary-600 text-white text-base sm:text-lg font-bold rounded-full transition-colors shadow-lg"
                     >
-                        {/* Glowing effect base */}
-                        <div className="absolute -inset-1 bg-primary-400 rounded-full opacity-20 blur-lg group-hover:opacity-50 transition-opacity animate-pulse" />
-
-                        <span className="relative flex items-center gap-3">
-                            {t.cta}
-                        </span>
-                    </button>
+                        {t.startExploring}
+                        <ArrowRight className="w-5 h-5" aria-hidden />
+                    </a>
+                    <a
+                        href="#teeko-ride"
+                        onClick={openStoreOnPhone}
+                        className="inline-flex items-center gap-2 px-7 py-4 border border-white/70 hover:bg-white hover:text-gray-900 text-white text-base sm:text-lg font-bold rounded-full transition-colors backdrop-blur-sm bg-black/20"
+                    >
+                        <Smartphone className="w-5 h-5" aria-hidden />
+                        {t.getApp}
+                    </a>
                 </div>
 
                 {/* Quick Stats: values come from lib/business.ts, never inline */}

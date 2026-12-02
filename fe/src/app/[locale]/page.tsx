@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Navigation } from "@/components/layout/Navigation";
 import { HeroSection } from "@/components/sections/HeroSection";
+import { ExploreSection } from "@/components/sections/ExploreSection";
+import { TeekoAiSection } from "@/components/sections/TeekoAiSection";
+import { TeekoRideSection } from "@/components/sections/TeekoRideSection";
 import { FeaturedSection } from "@/components/sections/FeaturedSection";
 import { EsimSection } from "@/components/sections/EsimSection";
 import { BlogSection } from "@/components/sections/BlogSection";
@@ -68,6 +71,12 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
       <main>
         <HeroSection />
 
+        {/* Quick routes; the hero's "Start exploring" scrolls here */}
+        <ExploreSection locale={locale} dict={dict.home.explore} />
+
+        {/* Teeko AI on WhatsApp */}
+        <TeekoAiSection dict={dict.home.teekoAi} />
+
         {/* 1. Featured Places */}
         {restaurants.length > 0 && (
           <FeaturedSection restaurants={restaurants.slice(0, 4)} />
@@ -78,6 +87,9 @@ export default async function Home({ params }: PageProps<"/[locale]">) {
 
         {/* 3. Explore Blogs */}
         <BlogSection posts={blogPosts} locale={locale} dict={dict.home.blog} />
+
+        {/* Teeko Ride app: the hero's "Get the app" scrolls here */}
+        <TeekoRideSection dict={dict.home.ride} />
       </main>
       <Footer />
     </div>

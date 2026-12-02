@@ -11,7 +11,9 @@ import { TTKLIA_URL } from "./business.ts";
  * The ttklia site, the primary conversion (AGENTS.md "Conversion"). External, so it
  * opens in a new tab; the UTMs tell ttklia's analytics which link was used.
  */
-const ttklia = (placement: string) => `${TTKLIA_URL}/?utm_source=teeko&utm_medium=nav&utm_campaign=${placement}`;
+export const ttkliaLink = (medium: string, placement: string, path = "/") =>
+    `${TTKLIA_URL}${path}?utm_source=teeko&utm_medium=${medium}&utm_campaign=${placement}`;
+const ttklia = (placement: string) => ttkliaLink("nav", placement);
 
 export type NavLabelKey = "home" | "restaurants" | "travelSim" | "blog" | "airportTransfer";
 export type FooterLabelKey = NavLabelKey | "privacyPolicy" | "termsOfService" | "privacy" | "terms";

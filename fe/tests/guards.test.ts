@@ -134,6 +134,22 @@ test("every ttklia.com reference is the canonical https URL", () => {
     assert.deepEqual(bad, [], `ttklia.com references that are not TTKLIA_URL:\n${bad.join("\n")}`);
 });
 
+test("WhatsApp links and the Teeko AI number come only from business.ts", () => {
+    // A retyped wa.me link or number drifts silently when the number changes,
+    // and a wrong digit sends tourists' messages to a stranger.
+    const digits = biz.TEEKO_AI_WHATSAPP.replace(/\D/g, "").slice(-9);
+    const bad: string[] = [];
+    for (const f of PUBLISHED) {
+        if (f.path === "src/lib/business.ts") continue;
+        f.lines.forEach((line, i) => {
+            if (/wa\.me\/|api\.whatsapp\.com|whatsapp\.com\/send/i.test(line) || line.replace(/\D/g, "").includes(digits)) {
+                bad.push(`${f.path}:${i + 1}`);
+            }
+        });
+    }
+    assert.deepEqual(bad, [], `Retyped WhatsApp link or number (import TEEKO_AI_WHATSAPP_URL):\n${bad.join("\n")}`);
+});
+
 // ---------------------------------------------------------------------------
 // 2. Client-supplied figures carry a dated source
 // ---------------------------------------------------------------------------
