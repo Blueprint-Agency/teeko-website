@@ -118,5 +118,21 @@
     "becomes": "禁区（过了出境移民关卡）：给出境旅客",
     "reason": "Airside heading said \"before immigration\"; airside is past departure immigration",
     "date": "2026-11-05"
+  },
+  {
+    "locale": "ms",
+    "slug": "tempat-menarik-di-kl",
+    "block": "Perkara Utama",
+    "becomes": "Perkara Penting",
+    "reason": "House BM heading for the key takeaways section, as in the other BM posts",
+    "date": "2026-12-02"
+  },
+  {
+    "locale": "ms",
+    "slug": "pelan-sim-card-malaysia",
+    "block": "Perkara Utama",
+    "becomes": "Perkara Penting",
+    "reason": "House BM heading for the key takeaways section, as in the other BM posts",
+    "date": "2026-12-02"
   }
 ]
