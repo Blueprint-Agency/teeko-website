@@ -23,7 +23,7 @@ page moves.** Statuses: Not started, In progress, Blocked, Built (written, waiti
 or publishing), Live (published on teeko.ai), Dropped. Code work (the Build rows) is Built when
 it is merged and Live when it is deployed.
 
-71 pieces, 213 pages. The Slug column is the English URL; fill it in once a post is published.
+72 pieces, 216 pages. The Slug column is the English URL; fill it in once a post is published.
 
 Keep the ID column. It is how the tracker matches rows. A new row needs a new, unused ID.
 
@@ -33,9 +33,9 @@ October 2026. 21 pieces while the ttklia.com path and the locale layer were buil
 
 | ID | Piece | Primary keyword | Type | Slug | BM | 中文 | Status | Evidence |
 |---|---|---|---|---|---|---|---|---|
-| tk001 | ttklia.com cta on all 12 existing posts + nav link |  | Build |  |  |  | In progress | Not counted in the 71 pieces. 15 Oct 2026: ttklia cta block added in admin to the 9 older posts without one (the 3 F1 posts already link the F1 shuttle), UTM utm_medium=blog&utm_campaign=<slug>&utm_content=en. Nav link “Airport Transfer” (utm_medium=nav) is live on teeko.ai (15 Oct 2026, main d834a50). OPEN-ITEMS #1: the client has not confirmed the UTM convention |
-| tk002 | Locale layer: data model, routing, hreflang, switcher |  | Build |  |  |  | Live | Not counted in the 71 pieces. OPEN-ITEMS #2: every BM and 中文 piece depends on it |
-| tk003 | GA4 outbound-click event · restaurant page metadata · F1 cluster refresh |  | Build |  |  |  | Not started | Not counted in the 71 pieces. KPI 2 baseline and a quick ranking lift |
+| tk001 | ttklia.com cta on all 12 existing posts + nav link |  | Build |  |  |  | In progress | Not counted in the 72 pieces. 15 Oct 2026: ttklia cta block added in admin to the 9 older posts without one (the 3 F1 posts already link the F1 shuttle), UTM utm_medium=blog&utm_campaign=<slug>&utm_content=en. Nav link “Airport Transfer” (utm_medium=nav) is live on teeko.ai (15 Oct 2026, main d834a50). OPEN-ITEMS #1: the client has not confirmed the UTM convention |
+| tk002 | Locale layer: data model, routing, hreflang, switcher |  | Build |  |  |  | Live | Not counted in the 72 pieces. OPEN-ITEMS #2: every BM and 中文 piece depends on it |
+| tk003 | GA4 outbound-click event · restaurant page metadata · F1 cluster refresh |  | Build |  |  |  | Not started | Not counted in the 72 pieces. KPI 2 baseline and a quick ranking lift |
 | tk004 | MDAC: fill in Malaysia's arrival card before you fly | mdac malaysia | Transport · EN | /blog/mdac-malaysia | Live · MDAC Malaysia: Cara Isi Kad Ketibaan Sebelum Terbang · `mdac malaysia` · /ms/blog/cara-isi-mdac-malaysia · was tk024 | Live · 马来西亚入境卡MDAC：出发前怎么填写 · `马来西亚入境卡` · /zh/blog/mdac-malaysia · was tk034 | Live | 14,800/mo · SD 32. Route: Homepage: plan the ride |
 | tk005 | KLIA2 to KL Sentral: bus, train, taxi and Grab compared | transport from klia2 to kl sentral | Transport · EN | /blog/klia2-to-kl-sentral | Live · KLIA2 ke KL Sentral: Bas, Tren, Teksi atau Grab · `klia2 ke kl sentral` · /ms/blog/klia2-ke-kl-sentral · 210/mo · SD 17 · was tk025 | Live · 吉隆坡机场到市区：KLIA2去KL Sentral怎么走 · `吉隆坡机场到市区` · /zh/blog/klia2-to-kl-sentral · 30/mo · SD 42 · was tk035 | Live | 1,600/mo · SD 16. Route: Bus: KLIA2 → KL Sentral. Publish after tk166 (links its Lalaport section) |
 | tk006 | Arriving at KLIA2: from the gate to your ride | klia2 arrival hall | Transport · EN | /blog/klia2-arrival-hall | Live · Balai Ketibaan KLIA2: Dari Pintu Pesawat ke Bas atau Teksi · `balai ketibaan klia2` · /ms/blog/balai-ketibaan-klia2 · was tk026 | Live · KLIA2入境大厅：下机后怎么去搭车 · `KLIA2入境大厅` · /zh/blog/klia2-arrival-hall · was tk036 | Live | 590/mo · SD 31. Retargeted 11 Oct: “klia2 arrival guide” measured 10, “klia2 arrival” is flight-status intent. “klia2 arrival pick up point” 320/mo · SD 14 is the secondary. Route: /bus/destinations |
@@ -91,6 +91,7 @@ December 2026
 | tk051 | Things to do in Kuala Lumpur | things to do in kuala lumpur | Destination · EN |  | Not started · Tempat menarik di KL · `tempat menarik di kl` · 3,600/mo · SD 37 · was tk091 | Not started · 吉隆坡景点 · `吉隆坡景点` · 1,900/mo · SD 62 · was tk101 | Not started | 8,100/mo · SD 24. Route: Bus: KLIA2 → KL Sentral |
 | tk052 | Malaysia SIM card: which plan for how many days | sim card malaysia | SIM · EN |  | Not started · keyword to measure · was tk092 | Not started · keyword to measure · was tk102 | Not started | 1,300/mo · SD 15. Route: SIM booking, then bus |
 | tk053 | New Year's Eve in KL: where to watch, how to get back | new year eve kl | Destination · EN |  | Not started · keyword to measure · was tk093 | Not started · keyword to measure · was tk103 | Not started | Route: Taxi booking |
+| tk199 | Teeko Ride roadshow at KLIA2, 7 to 13 December 2026 | teeko ride | Event · EN | /blog/teeko-ride-roadshow-klia2 | Built · Roadshow Teeko Ride di KLIA2: 7 hingga 13 Disember 2026 · `teeko ride` · /ms/blog/roadshow-teeko-ride-klia2 | Built · Teeko Ride KLIA2路演：2026年12月7日至13日 · `teeko ride` · /zh/blog/teeko-ride-roadshow-klia2 | Built | Added 2 Dec 2026 at the client's request, from the roadshow poster (Roadshow - Dec 2026 folder). Brand keyword, no measured volume; no page ranks for it yet. Codes TEEKO50 (50% off second ride, first 100 new users, from 7 Dec) and KLIA2NEXT5 (5% off, every new sign-up). App links decoded from the poster QR codes. Route: /guide/how-to-get-from-klia2 plus Teeko Ride on Google Play and the App Store. ⚑ Booth hours, exact spot on Level 1 and a terms and conditions page not supplied. Event ends 13 Dec: update or unpublish after |
 
 ## Month 4: North + Festive Prep
 
@@ -125,7 +126,7 @@ February 2027. 7 planned + 3 Search Console slots
 | tk111 | Search Console slot 1 |  | GSC slot · EN |  | Not started · Search Console slot 1, BM version · keyword to measure · ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page · was tk152 | Not started · Search Console slot 1, 中文 version · keyword to measure · ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page · was tk162 | Not started | ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page |
 | tk112 | Search Console slot 2 |  | GSC slot · EN |  | Not started · Search Console slot 2, BM version · keyword to measure · ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page · was tk153 | Not started · Search Console slot 2, 中文 version · keyword to measure · ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page · was tk163 | Not started | ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page |
 | tk113 | Search Console slot 3 |  | GSC slot · EN |  | Not started · Search Console slot 3, BM version · keyword to measure · ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page · was tk154 | Not started · Search Console slot 3, 中文 version · keyword to measure · ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page · was tk164 | Not started | ⚑ Chosen in the first week of Feb from page-2 queries with no dedicated page |
-| tk134 | Refresh pass: rework Month 1–2 pieces at positions 11–30; food-to-route internal links |  | Optimise |  |  |  | Not started | Not counted in the 71 pieces. From Search Console data |
+| tk134 | Refresh pass: rework Month 1–2 pieces at positions 11–30; food-to-route internal links |  | Optimise |  |  |  | Not started | Not counted in the 72 pieces. From Search Console data |
 
 ## Month 6: Compound
 
@@ -143,4 +144,4 @@ March 2027. 4 planned + 6 Search Console slots
 | tk142 | Search Console slot 7 |  | GSC slot · EN |  | Not started | Not started | Not started | ⚑ Chosen in the first week of Mar from live Search Console data |
 | tk143 | Search Console slot 8 |  | GSC slot · EN |  | Not started | Not started | Not started | ⚑ Chosen in the first week of Mar from live Search Console data |
 | tk144 | Search Console slot 9 |  | GSC slot · EN |  | Not started | Not started | Not started | ⚑ Chosen in the first week of Mar from live Search Console data |
-| tk165 | Second refresh pass, schema across the library, 6-month KPI report, Month 7+ calendar |  | Optimise |  |  |  | Not started | Not counted in the 71 pieces |
+| tk165 | Second refresh pass, schema across the library, 6-month KPI report, Month 7+ calendar |  | Optimise |  |  |  | Not started | Not counted in the 72 pieces |
