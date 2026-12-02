@@ -176,15 +176,15 @@ const SocialCard = ({ post }: { post: SocialPost }) => {
             <div className="absolute bottom-0 left-0 right-0 p-4 text-white">
                 <div className="flex items-center gap-2 mb-2">
                     {post.source === 'xhs' || post.type === 'xhs' ? (
-                        <span className="text-[10px] font-bold bg-red-600 text-white px-2 py-0.5 rounded shadow-sm">
+                        <span className="text-xs font-bold bg-red-600 text-white px-2 py-0.5 rounded shadow-sm">
                             XHS
                         </span>
                     ) : (post.source === 'ig_reel' || post.type === 'ig_reel' || (post.source || '').toLowerCase() === 'instagram') ? (
-                        <span className="text-[10px] font-bold bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white px-2 py-0.5 rounded shadow-sm">
+                        <span className="text-xs font-bold bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] text-white px-2 py-0.5 rounded shadow-sm">
                             REELS
                         </span>
                     ) : (
-                        <span className="text-[10px] font-bold bg-red-700 text-white px-2 py-0.5 rounded shadow-sm uppercase">
+                        <span className="text-xs font-bold bg-red-700 text-white px-2 py-0.5 rounded shadow-sm uppercase">
                             {post.source || 'YouTube'}
                         </span>
                     )}

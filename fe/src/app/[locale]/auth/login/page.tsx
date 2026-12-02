@@ -257,7 +257,7 @@ function LoginForm() {
                             <div className="absolute inset-0 flex items-center">
                                 <div className="w-full border-t border-gray-100 dark:border-zinc-800"></div>
                             </div>
-                            <div className="relative flex justify-center text-[10px] uppercase">
+                            <div className="relative flex justify-center text-xs uppercase">
                                 <span className="bg-white dark:bg-zinc-900 px-3 text-gray-400 dark:text-zinc-500 font-bold tracking-[0.2em] leading-none">{t.or}</span>
                             </div>
                         </div>

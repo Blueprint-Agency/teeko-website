@@ -110,15 +110,17 @@ export default async function BlogPostPage({ params }: PageProps<"/[locale]/blog
                         </h4>
                     );
                 case "paragraph":
-                    // Automatically add target="_blank" to all links
-                    const processedContent = block.content.replace(
-                        /<a /g,
-                        '<a target="_blank" rel="noopener noreferrer" '
-                    );
+                    // Automatically add target="_blank" to all links. Tables are
+                    // written with inline cell styles; drop them so every table
+                    // takes the one design in globals.css (`.blog-body`).
+                    const processedContent = block.content
+                        .replace(/<a /g, '<a target="_blank" rel="noopener noreferrer" ')
+                        .replace(/<div style="overflow-x:\s*auto;?">(\s*<table)/g, '<div class="blog-table">$1')
+                        .replace(/(<(?:table|thead|tbody|tfoot|tr|th|td)\b[^>]*?)\s+style="[^"]*"/g, "$1");
                     return (
                         <div
                             key={block.id}
-                            className={`${baseClasses} text-lg leading-relaxed mb-6 [&_ul]:list-disc [&_ul]:list-outside [&_ul]:ml-5 [&_ol]:list-decimal [&_ol]:list-outside [&_ol]:ml-5 [&_a]:text-red-600 dark:[&_a]:text-red-400 [&_a]:underline [&_a]:font-bold`}
+                            className={`blog-body ${baseClasses} text-lg leading-relaxed mb-6 [&_ul]:list-disc [&_ul]:list-outside [&_ul]:ml-5 [&_ol]:list-decimal [&_ol]:list-outside [&_ol]:ml-5 [&_a]:text-red-600 dark:[&_a]:text-red-400 [&_a]:underline [&_a]:font-bold`}
                             dangerouslySetInnerHTML={{ __html: processedContent }}
                         />
                     );
@@ -171,7 +173,7 @@ export default async function BlogPostPage({ params }: PageProps<"/[locale]/blog
                                 </div>
                                 <div className="flex-1">
                                     <div className="flex items-center gap-2 mb-3">
-                                        <span className="px-3 py-1 bg-red-600 text-white text-[10px] font-bold uppercase tracking-widest rounded-full">{t.editorsPick}</span>
+                                        <span className="px-3 py-1 bg-red-600 text-white text-xs font-bold uppercase tracking-widest rounded-full">{t.editorsPick}</span>
                                         <div className="flex items-center text-yellow-500">
                                             <Star className="h-4 w-4 fill-current" />
                                             <span className="ml-1 text-sm font-bold text-gray-900 dark:text-white">

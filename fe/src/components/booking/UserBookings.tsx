@@ -198,12 +198,12 @@ export function UserBookings() {
                                             <div>
                                                 <h4 className="font-bold text-gray-900 dark:text-white text-base leading-tight truncate mb-1">{nameOf(booking)}</h4>
                                                 <div className="flex items-center gap-3">
-                                                    <span className="text-[10px] font-bold text-gray-500 dark:text-gray-400 uppercase tracking-widest bg-[var(--card-bg)] px-2 py-0.5 rounded-md border border-[var(--border)]">{fmt(t.quantity, { n: booking.quantity })}</span>
+                                                    <span className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-widest bg-[var(--card-bg)] px-2 py-0.5 rounded-md border border-[var(--border)]">{fmt(t.quantity, { n: booking.quantity })}</span>
                                                     <span className="text-sm font-bold text-red-600 dark:text-red-400">{booking.price}</span>
                                                 </div>
                                             </div>
 
-                                            <div className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-[10px] font-bold uppercase tracking-wider ${getStatusColor(booking.status)}`}>
+                                            <div className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-bold uppercase tracking-wider ${getStatusColor(booking.status)}`}>
                                                 {getStatusIcon(booking.status)}
                                                 {statusLabel(booking.status)}
                                             </div>
@@ -314,7 +314,7 @@ export function UserBookings() {
                         </div>
 
                         <div className="bg-[var(--card-bg)] rounded-2xl p-6 border border-[var(--border)]">
-                            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-[0.2em] block mb-2">{t.manualCode}</span>
+                            <span className="text-xs font-bold text-gray-400 uppercase tracking-[0.2em] block mb-2">{t.manualCode}</span>
                             <span className="text-3xl font-black text-gray-900 dark:text-white tracking-[0.2em] font-mono">{qrBooking.verificationCode}</span>
                         </div>
                     </div>

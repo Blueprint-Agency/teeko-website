@@ -124,11 +124,11 @@ export function LocationCarousel({ restaurants, locationName, locationId }: Loca
                                         <div className="flex items-center gap-2">
                                             <div className="flex items-center gap-1 bg-red-600 px-2 py-0.5 rounded-lg shadow-lg">
                                                 <Star className="h-2.5 w-2.5 fill-white text-white" />
-                                                <span className="text-[10px] font-black text-white">
+                                                <span className="text-xs font-black text-white">
                                                     {calculateCombinedRating(restaurant.stats?.googleStats, restaurant.stats?.tripAdvisorStats).toFixed(1)}
                                                 </span>
                                             </div>
-                                            <span className="text-[9px] font-black uppercase tracking-widest text-white bg-white/20 backdrop-blur-md px-2 py-0.5 rounded-lg border border-white/20">
+                                            <span className="text-xs font-black uppercase tracking-widest text-white bg-white/20 backdrop-blur-md px-2 py-0.5 rounded-lg border border-white/20">
                                                 {restaurant.cuisine || t.international}
                                             </span>
                                         </div>
@@ -136,7 +136,7 @@ export function LocationCarousel({ restaurants, locationName, locationId }: Loca
                                         <div>
                                             <h4 className="text-white text-xl font-black leading-none uppercase tracking-tighter mb-1.5 group-hover:text-red-400 transition-colors line-clamp-1">{restaurant.name}</h4>
                                             <div className="flex items-center justify-between">
-                                                <span className="text-[9px] font-black text-white/50 uppercase tracking-widest leading-none">
+                                                <span className="text-xs font-black text-white/50 uppercase tracking-widest leading-none">
                                                     {fmt(t.priceRange, { range: restaurant.priceRange || "$$" })}
                                                 </span>
                                             </div>

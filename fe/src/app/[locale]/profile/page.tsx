@@ -101,10 +101,10 @@ export default function ProfilePage() {
                                         <Mail className="w-5 h-5 text-gray-500 dark:text-gray-400" />
                                     </div>
                                     <div className="flex-1 min-w-0">
-                                        <p className="text-[10px] font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-0.5">{t.emailLabel}</p>
+                                        <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-0.5">{t.emailLabel}</p>
                                         <p className="text-sm font-semibold text-gray-900 dark:text-white truncate">{user?.email}</p>
                                     </div>
-                                    <span className="px-2.5 py-1 bg-green-50 dark:bg-green-900/20 text-green-600 text-[10px] font-bold rounded-lg uppercase tracking-wider flex-shrink-0">{t.verified}</span>
+                                    <span className="px-2.5 py-1 bg-green-50 dark:bg-green-900/20 text-green-600 text-xs font-bold rounded-lg uppercase tracking-wider flex-shrink-0">{t.verified}</span>
                                 </div>
 
                                 <div className="flex items-center gap-4 p-4 bg-[var(--background-alt)] rounded-xl">
@@ -112,7 +112,7 @@ export default function ProfilePage() {
                                         <Shield className="w-5 h-5 text-gray-500 dark:text-gray-400" />
                                     </div>
                                     <div className="flex-1">
-                                        <p className="text-[10px] font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-0.5">{t.roleLabel}</p>
+                                        <p className="text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-0.5">{t.roleLabel}</p>
                                         <p className="text-sm font-semibold text-gray-900 dark:text-white">{roles[user?.role] ?? user?.role}</p>
                                     </div>
                                 </div>

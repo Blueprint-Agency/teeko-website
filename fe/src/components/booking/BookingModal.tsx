@@ -227,7 +227,7 @@ export function BookingModal({ isOpen, onClose, pkg, user, onBookingSuccess, dis
                                         <CalendarIcon className="w-5 h-5 text-gray-400" />
                                     </button>
 
-                                    <p className="mt-2 text-[10px] text-gray-500 font-bold uppercase tracking-widest leading-relaxed">
+                                    <p className="mt-2 text-xs text-gray-500 font-bold uppercase tracking-widest leading-relaxed">
                                         {fmt(t.dateRange, { min: formatDisplayDate(minDateStr), max: formatDisplayDate(maxDateStr) })}
                                     </p>
                                 </div>
@@ -304,7 +304,7 @@ export function BookingModal({ isOpen, onClose, pkg, user, onBookingSuccess, dis
                                             </div>
 
                                             <div className="pt-4 border-t border-[var(--border)]">
-                                                <div className="flex items-center gap-2 text-[10px] text-gray-500 font-bold uppercase tracking-wider">
+                                                <div className="flex items-center gap-2 text-xs text-gray-500 font-bold uppercase tracking-wider">
                                                     <div className="w-2 h-2 rounded-full bg-red-600"></div>
                                                     {fmt(t.pickBetween, { min: formatDisplayDate(minDateStr), max: formatDisplayDate(maxDateStr) })}
                                                 </div>

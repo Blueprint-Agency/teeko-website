@@ -73,7 +73,7 @@ export function MaintenanceProvider({ children }: { children: React.ReactNode })
 
                 </div>
 
-                <div className="mt-16 text-[10px] font-bold text-[var(--muted)] tracking-widest">
+                <div className="mt-16 text-xs font-bold text-[var(--muted)] tracking-widest">
                     Teeko AI &bull; 2026
                 </div>
             </div>

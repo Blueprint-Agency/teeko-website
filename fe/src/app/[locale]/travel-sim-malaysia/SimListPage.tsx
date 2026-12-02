@@ -246,12 +246,12 @@ export function SimListPage() {
 
                                                         <div className="flex flex-wrap gap-2 mb-3">
                                                             {pkg.provider && (
-                                                                <span className="text-[10px] md:text-xs font-medium px-2.5 py-1 rounded-full bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400">
+                                                                <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400">
                                                                     {pkg.provider.name}
                                                                 </span>
                                                             )}
                                                             {pkg.duration && (
-                                                                <span className="text-[10px] md:text-xs font-medium px-2.5 py-1 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400">
+                                                                <span className="text-xs font-medium px-2.5 py-1 rounded-full bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400">
                                                                     {formatDuration(dict, pkg.duration, pkg.durationUnit)}
                                                                 </span>
                                                             )}

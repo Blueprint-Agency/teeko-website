@@ -262,15 +262,15 @@ export default function RegisterPage() {
                                 <div className="grid grid-cols-1 gap-2">
                                     <div className="flex items-center gap-2">
                                         {strength.length ? <CheckCircle2 className="w-3.5 h-3.5 text-green-500" /> : <XCircle className="w-3.5 h-3.5 text-gray-300 dark:text-zinc-700" />}
-                                        <span className={`text-[11px] font-bold tracking-wider ${strength.length ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-zinc-600'}`}>{t.requirementLength}</span>
+                                        <span className={`text-xs font-bold tracking-wider ${strength.length ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-zinc-600'}`}>{t.requirementLength}</span>
                                     </div>
                                     <div className="flex items-center gap-2">
                                         {strength.number ? <CheckCircle2 className="w-3.5 h-3.5 text-green-500" /> : <XCircle className="w-3.5 h-3.5 text-gray-300 dark:text-zinc-700" />}
-                                        <span className={`text-[11px] font-bold tracking-wider ${strength.number ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-zinc-600'}`}>{t.requirementNumber}</span>
+                                        <span className={`text-xs font-bold tracking-wider ${strength.number ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-zinc-600'}`}>{t.requirementNumber}</span>
                                     </div>
                                     <div className="flex items-center gap-2">
                                         {strength.symbol ? <CheckCircle2 className="w-3.5 h-3.5 text-green-500" /> : <XCircle className="w-3.5 h-3.5 text-gray-300 dark:text-zinc-700" />}
-                                        <span className={`text-[11px] font-bold tracking-wider ${strength.symbol ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-zinc-600'}`}>{t.requirementSymbol}</span>
+                                        <span className={`text-xs font-bold tracking-wider ${strength.symbol ? 'text-green-600 dark:text-green-400' : 'text-gray-400 dark:text-zinc-600'}`}>{t.requirementSymbol}</span>
                                     </div>
                                 </div>
                             </div>
@@ -327,7 +327,7 @@ export default function RegisterPage() {
                             <div className="absolute inset-0 flex items-center">
                                 <div className="w-full border-t border-gray-100 dark:border-zinc-800"></div>
                             </div>
-                            <div className="relative flex justify-center text-[10px] items-center">
+                            <div className="relative flex justify-center text-xs items-center">
                                 <span className="bg-white dark:bg-zinc-900 px-3 text-gray-400 dark:text-zinc-500 font-bold tracking-[0.2em] leading-none uppercase">{t.alreadyHaveOne}</span>
                             </div>
                         </div>

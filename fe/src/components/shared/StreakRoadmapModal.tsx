@@ -85,11 +85,11 @@ export function StreakRoadmapModal() {
                     <h2 className="text-xl font-bold text-gray-900 dark:text-white mb-2 tracking-tight">
                         {fmt(t.title, { count: streakCount })}
                     </h2>
-                    <p className="text-gray-500 dark:text-zinc-500 text-[13px] leading-relaxed max-w-[240px] mx-auto">
+                    <p className="text-gray-500 dark:text-zinc-500 text-sm leading-relaxed max-w-[240px] mx-auto">
                         {t.body}
                     </p>
 
-                    <div className="mt-5 inline-flex items-center px-4 py-1.5 bg-green-500/5 dark:bg-green-500/10 text-green-600 dark:text-green-500 text-[11px] font-bold uppercase tracking-widest rounded-full border border-green-500/10">
+                    <div className="mt-5 inline-flex items-center px-4 py-1.5 bg-green-500/5 dark:bg-green-500/10 text-green-600 dark:text-green-500 text-xs font-bold uppercase tracking-widest rounded-full border border-green-500/10">
                         {fmt(t.pointsToday, { points: pointsAdded })}
                     </div>
                 </div>
@@ -116,7 +116,7 @@ export function StreakRoadmapModal() {
                             return (
                                 <div key={i} className="relative z-10 flex flex-col items-center group">
                                     <div
-                                        className={`w-7 h-7 rounded-full flex items-center justify-center text-[10px] font-black tabular-nums transition-all duration-500 border-2 ${isPast
+                                        className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-black tabular-nums transition-all duration-500 border-2 ${isPast
                                                 ? 'bg-red-600 border-red-600 text-white'
                                                 : isCurrent
                                                     ? 'bg-white dark:bg-zinc-950 border-red-600 text-red-600 scale-125 shadow-xl shadow-red-600/10'
@@ -127,7 +127,7 @@ export function StreakRoadmapModal() {
                                     >
                                         {isPast ? <Check className="w-3.5 h-3.5" /> : isLastNode ? <Gift className="w-3.5 h-3.5" /> : nodePosition}
                                     </div>
-                                    <span className={`text-[9px] font-bold absolute -bottom-6 w-max uppercase tracking-widest ${isCurrent ? 'text-red-600' : 'text-gray-400 dark:text-zinc-600'}`}>
+                                    <span className={`text-xs font-bold absolute -bottom-6 w-max uppercase tracking-widest ${isCurrent ? 'text-red-600' : 'text-gray-400 dark:text-zinc-600'}`}>
                                         {fmt(t.dayShort, { day: startDay + i })}
                                     </span>
                                 </div>
@@ -140,7 +140,7 @@ export function StreakRoadmapModal() {
                             <h3 className="font-bold flex items-center justify-center gap-2 text-sm">
                                 <Gift className="w-4 h-4" /> {t.milestoneTitle}
                             </h3>
-                            <p className="opacity-70 text-[11px] mt-1">{t.milestoneBody}</p>
+                            <p className="opacity-70 text-xs mt-1">{t.milestoneBody}</p>
                         </div>
                     )}
 

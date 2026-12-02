@@ -103,7 +103,7 @@ export function RestaurantCard({
 
                 {/* Open Status */}
                 {isOpen !== undefined && (
-                    <div className={`absolute bottom-3 left-3 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider shadow-md ${isOpen ? "bg-green-500 text-white" : "bg-gray-500 text-white"
+                    <div className={`absolute bottom-3 left-3 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-md ${isOpen ? "bg-green-500 text-white" : "bg-gray-500 text-white"
                         }`}>
                         {isOpen ? t.openNow : t.closed}
                     </div>
@@ -115,12 +115,12 @@ export function RestaurantCard({
                 {/* Location / Tag */}
                 <div className="flex items-center gap-2 mb-2">
                     {location?.name && (
-                        <span className="px-2 py-0.5 bg-red-50 dark:bg-red-950/30 text-red-600 dark:text-red-400 text-[9px] font-bold uppercase tracking-wider rounded-lg">
+                        <span className="px-2 py-0.5 bg-red-50 dark:bg-red-950/30 text-red-600 dark:text-red-400 text-xs font-bold uppercase tracking-wider rounded-lg">
                             {location.name}
                         </span>
                     )}
                     {cuisine && (
-                        <div className="flex items-center gap-1 text-[9px] font-bold text-gray-400 uppercase tracking-wider">
+                        <div className="flex items-center gap-1 text-xs font-bold text-gray-400 uppercase tracking-wider">
                             <Utensils className="w-2.5 h-2.5" />
                             {cuisine}
                         </div>
@@ -138,7 +138,7 @@ export function RestaurantCard({
                 )}
 
                 {!text && address && (
-                    <div className="flex items-start gap-1.5 text-gray-500 dark:text-gray-400 text-[11px] mb-3">
+                    <div className="flex items-start gap-1.5 text-gray-500 dark:text-gray-400 text-xs mb-3">
                         <MapPin className="w-3 h-3 text-red-500 shrink-0 mt-0.5" />
                         <span className="line-clamp-1">{address}</span>
                     </div>
@@ -146,12 +146,12 @@ export function RestaurantCard({
 
                 <div className="mt-auto pt-3 border-t border-[var(--border)] flex items-center justify-between">
                     <div className="flex flex-col">
-                        <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest leading-none mb-0.5">{t.price}</span>
+                        <span className="text-xs font-bold text-gray-400 uppercase tracking-widest leading-none mb-0.5">{t.price}</span>
                         <span className="text-xs font-bold text-gray-900 dark:text-white">{priceRange}</span>
                     </div>
 
                     <div className="flex flex-col items-end">
-                        <span className="text-[9px] font-bold text-gray-400 uppercase tracking-widest leading-none mb-0.5">{t.reviews}</span>
+                        <span className="text-xs font-bold text-gray-400 uppercase tracking-widest leading-none mb-0.5">{t.reviews}</span>
                         <span className="text-xs font-bold text-gray-900 dark:text-white">{fmt(t.reviewCount, { count: displayReviewCount })}</span>
                     </div>
                 </div>
@@ -160,7 +160,7 @@ export function RestaurantCard({
                     <div className="mt-3 flex gap-2">
                         <button
                             onClick={handleReserveClick}
-                            className="flex-1 bg-red-600 text-[10px] text-white font-bold py-2 rounded-xl hover:bg-red-700 transition-all shadow-md active:scale-95"
+                            className="flex-1 bg-red-600 text-xs text-white font-bold py-2 rounded-xl hover:bg-red-700 transition-all shadow-md active:scale-95"
                         >
                             {t.viewDetails}
                         </button>
@@ -169,7 +169,7 @@ export function RestaurantCard({
                                 e.stopPropagation();
                                 router.push(`/restaurant/${slug}#menu`);
                             }}
-                            className="flex-1 border border-[var(--border)] text-gray-700 dark:text-gray-300 text-[10px] font-bold py-2 rounded-xl hover:bg-gray-50 dark:hover:bg-zinc-800/50 transition-all active:scale-95"
+                            className="flex-1 border border-[var(--border)] text-gray-700 dark:text-gray-300 text-xs font-bold py-2 rounded-xl hover:bg-gray-50 dark:hover:bg-zinc-800/50 transition-all active:scale-95"
                         >
                             Menu
                         </button> */}

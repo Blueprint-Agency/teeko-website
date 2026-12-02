@@ -171,12 +171,12 @@ export function ReferralSection() {
                                     </div>
                                     <div>
                                         <p className="text-sm font-bold text-gray-900 dark:text-white">{referee.name}</p>
-                                        <p className="text-[10px] font-medium text-gray-500 dark:text-zinc-500 uppercase tracking-tighter">{referee.email}</p>
+                                        <p className="text-xs font-medium text-gray-500 dark:text-zinc-500 uppercase tracking-tighter">{referee.email}</p>
                                     </div>
                                 </div>
                                 <div className="text-right">
-                                    <p className="text-[10px] font-bold text-gray-400 dark:text-zinc-600 uppercase tracking-widest">{t.joined}</p>
-                                    <p className="text-[11px] font-bold text-gray-900 dark:text-white">
+                                    <p className="text-xs font-bold text-gray-400 dark:text-zinc-600 uppercase tracking-widest">{t.joined}</p>
+                                    <p className="text-xs font-bold text-gray-900 dark:text-white">
                                         {new Date(referee.createdAt).toLocaleDateString(INTL_LOCALE[locale])}
                                     </p>
                                 </div>

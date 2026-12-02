@@ -85,7 +85,7 @@ export function LanguageSwitcher({
                         title={LOCALE_NAME[l]}
                         aria-current={l === locale ? "true" : undefined}
                         onClick={(event) => choose(event, l, i)}
-                        className={`relative z-10 flex h-7 min-w-10 items-center justify-center rounded-full px-2.5 text-xs font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 ${
+                        className={`relative z-10 flex h-7 min-w-10 items-center justify-center whitespace-nowrap rounded-full px-2.5 text-xs font-semibold transition-colors motion-reduce:transition-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-500 ${
                             i === selected ? styles.active : styles.idle
                         }`}
                         style={{ transitionDuration: `${SLIDE_MS}ms` }}

@@ -17,7 +17,7 @@ export function TeekoRideSection({ dict }: { dict: Dictionary["home"]["ride"] })
                             <Image src="/images/teeko-ride/app-icon.jpg" alt="" width={192} height={192} className="h-12 w-12 rounded-[0.85rem] shadow-sm" />
                             <span className="text-lg font-bold text-[var(--foreground)]">Teeko Ride</span>
                         </div>
-                        <h2 className="mt-5 text-[1.75rem] sm:text-4xl font-bold leading-[1.1] tracking-tight text-[var(--foreground)] text-balance [word-break:keep-all]">
+                        <h2 className="mt-5 text-3xl sm:text-4xl font-bold leading-[1.1] tracking-tight text-[var(--foreground)] text-balance [word-break:keep-all]">
                             {dict.title}
                         </h2>
                         <p className="mt-4 max-w-[44ch] text-base sm:text-lg leading-relaxed text-[var(--muted)]">{dict.body}</p>

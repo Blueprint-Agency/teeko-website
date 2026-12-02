@@ -468,6 +468,26 @@ test("the locale root and the chrome every page renders never read request heade
     assert.deepEqual(bad, [], `Dynamic request APIs in always-rendered files:\n${bad.join("\n")}`);
 });
 
+test("text stays at standard, readable sizes", () => {
+    // The root was once fixed at 14px "to reduce overall UI size", which shrank
+    // every rem on the site (body text ~13px, labels ~10px) and overrode the
+    // visitor's own browser setting. Labels were also hard-coded at 9 to 11px.
+    // Floor: text-xs (12px). Use the Tailwind scale, not pixel values.
+    const css = readFileSync(join(FE_ROOT, "src/app/globals.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "");
+    const rootSize = [...css.matchAll(/(?:^|[\s,}])(?::root|html)\s*\{[^}]*?font-size\s*:/g)];
+    assert.equal(rootSize.length, 0, "globals.css sets a root font-size; leave 1rem at the browser default");
+    const bad: string[] = [];
+    for (const f of PUBLISHED) {
+        f.lines.forEach((line, i) => {
+            for (const m of line.matchAll(/text-\[(\d+(?:\.\d+)?)(px|rem)\]/g)) {
+                const px = m[2] === "px" ? Number(m[1]) : Number(m[1]) * 16;
+                if (px < 12) bad.push(`${f.path}:${i + 1}  ${m[0]}`);
+            }
+        });
+    }
+    assert.deepEqual(bad, [], `Text below 12px (use text-xs or larger):\n${bad.join("\n")}`);
+});
+
 test("public internal links carry the language prefix", () => {
     // A bare href="/restaurants" in public code sends a BM or 中文 visitor to
     // the English site. Links must go through pathFor(locale, ...) on the

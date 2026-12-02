@@ -87,7 +87,7 @@ export function Navigation({
                                     href={item.href}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className={`inline-flex items-center gap-1 whitespace-nowrap px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 ${item.special
+                                    className={`inline-flex items-center gap-1 whitespace-nowrap px-3 xl:px-4 py-2 text-sm font-medium rounded-full transition-all duration-300 ${item.special
                                         // An outlined button with an arrow: an action that leaves the
                                         // site, not a "you are here" marker (designer feedback, Dec 2026).
                                         ? `border border-primary-500 hover:bg-primary-500 hover:text-white ${isScrolled
@@ -106,8 +106,8 @@ export function Navigation({
                                     key={item.href}
                                     href={localePath(item.href)}
                                     aria-current={isActive(item.href) ? "page" : undefined}
-                                    className={`relative whitespace-nowrap px-4 py-2 text-sm font-medium rounded-lg transition-colors ${isActive(item.href)
-                                        ? `after:absolute after:left-4 after:right-4 after:bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary-500 ${isScrolled ? "text-gray-900 dark:text-white" : "text-white"}`
+                                    className={`relative whitespace-nowrap px-3 xl:px-4 py-2 text-sm font-medium rounded-lg transition-colors ${isActive(item.href)
+                                        ? `after:absolute after:left-3 after:right-3 xl:after:left-4 xl:after:right-4 after:bottom-0.5 after:h-0.5 after:rounded-full after:bg-primary-500 ${isScrolled ? "text-gray-900 dark:text-white" : "text-white"}`
                                         : isScrolled
                                             ? "text-gray-700 dark:text-gray-300 hover:text-red-500 dark:hover:text-red-400 hover:bg-[var(--background-alt)]"
                                             : "text-white/90 hover:text-white hover:bg-white/10"
@@ -139,7 +139,7 @@ export function Navigation({
                         ) : (
                             <Link
                                 href={localePath("/auth/login")}
-                                className="hidden sm:inline-flex items-center whitespace-nowrap px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-[13px] font-semibold rounded-full transition-colors shadow-sm"
+                                className="hidden sm:inline-flex items-center whitespace-nowrap px-4 py-2 bg-primary-500 hover:bg-primary-600 text-white text-sm font-semibold rounded-full transition-colors shadow-sm"
                             >
                                 {dict.common.nav.signIn}
                             </Link>

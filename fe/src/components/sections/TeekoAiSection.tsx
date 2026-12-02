@@ -18,7 +18,7 @@ export function TeekoAiSection({ dict }: { dict: Dictionary["home"]["teekoAi"] }
             <div className="max-w-container mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="relative rounded-[2rem] bg-primary-600 lg:flex lg:min-h-[400px] lg:items-center">
                     <div className="relative z-10 px-6 pt-10 sm:px-10 sm:pt-12 lg:w-[48%] lg:py-14 lg:pl-14 lg:pr-4 xl:w-[46%] xl:pr-0">
-                        <h2 className="text-[1.75rem] sm:text-4xl font-bold leading-[1.1] tracking-tight text-white text-balance [word-break:keep-all]">
+                        <h2 className="text-3xl sm:text-4xl font-bold leading-[1.1] tracking-tight text-white text-balance [word-break:keep-all]">
                             {dict.title}
                         </h2>
                         <p className="mt-4 max-w-[44ch] text-base sm:text-lg leading-relaxed text-primary-50/90">

@@ -189,7 +189,7 @@ const RestaurantsPage = ({ initialRestaurants, locations }: RestaurantsPageProps
                             <div className="bg-gray-900 rounded-xl p-4 text-white relative overflow-hidden group cursor-pointer shadow-lg">
                                 <div className="absolute inset-0 bg-gradient-to-tr from-red-600/20 to-transparent"></div>
                                 <Map className="w-8 h-8 mb-2 text-red-500" />
-                                <h4 className="font-bold text-lg">{t.mapTitle}</h4>
+                                <h4 className="font-bold text-lg text-white">{t.mapTitle}</h4>
                                 <p className="text-gray-400 text-sm">{t.mapBody}</p>
                             </div>
                         </div>
@@ -305,7 +305,7 @@ const RestaurantsPage = ({ initialRestaurants, locations }: RestaurantsPageProps
                             <div className="bg-gray-900 rounded-xl p-6 text-white relative overflow-hidden group cursor-pointer shadow-lg mt-auto">
                                 <div className="absolute inset-0 bg-gradient-to-tr from-red-600/20 to-transparent"></div>
                                 <Map className="w-8 h-8 mb-2 text-red-500" />
-                                <h4 className="font-bold text-lg">{t.mapTitle}</h4>
+                                <h4 className="font-bold text-lg text-white">{t.mapTitle}</h4>
                                 <p className="text-gray-400 text-sm">{t.mapBody}</p>
                             </div>
                         </div>

@@ -95,7 +95,7 @@ export function HeroSection() {
                     {HERO_STATS.map((stat) => (
                         <div key={stat.label} className="text-center">
                             <div className="text-lg sm:text-2xl lg:text-3xl font-bold text-white mb-0.5">{stat.value}</div>
-                            <div className="text-[10px] sm:text-xs text-white/70">{statLabels[stat.label] ?? stat.label}</div>
+                            <div className="text-xs text-white/70">{statLabels[stat.label] ?? stat.label}</div>
                         </div>
                     ))}
                 </div>

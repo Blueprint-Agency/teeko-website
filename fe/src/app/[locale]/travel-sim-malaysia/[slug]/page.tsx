@@ -164,11 +164,11 @@ export default async function EsimPackagePage({ params }: PageProps<"/[locale]/t
                             <div className="p-8 md:p-14 lg:p-20 flex flex-col justify-center">
                                 <div className="mb-6 md:mb-10">
                                     <div className="flex flex-wrap gap-2 mb-6">
-                                        <span className="px-3 py-1 bg-red-600 text-white rounded-full text-[10px] font-black uppercase tracking-widest">
+                                        <span className="px-3 py-1 bg-red-600 text-white rounded-full text-xs font-black uppercase tracking-widest">
                                             {t.badge}
                                         </span>
                                         {pkg.provider && (
-                                            <span className="px-3 py-1 bg-gray-100 dark:bg-zinc-800 text-gray-600 dark:text-gray-400 rounded-full text-[10px] font-black uppercase tracking-widest">
+                                            <span className="px-3 py-1 bg-gray-100 dark:bg-zinc-800 text-gray-600 dark:text-gray-400 rounded-full text-xs font-black uppercase tracking-widest">
                                                 {pkg.provider.name}
                                             </span>
                                         )}

@@ -75,7 +75,7 @@ export function UserPoints() {
                         <div className="w-10 h-10 rounded-xl bg-white dark:bg-zinc-800 flex items-center justify-center text-gray-500 dark:text-gray-400 border border-[var(--border)] shadow-sm">
                             <Award className="w-5 h-5" />
                         </div>
-                        <p className="text-[10px] uppercase tracking-[0.15em] font-bold text-gray-500 dark:text-zinc-500">{t.totalPoints}</p>
+                        <p className="text-xs uppercase tracking-[0.15em] font-bold text-gray-500 dark:text-zinc-500">{t.totalPoints}</p>
                     </div>
                     <p className="text-4xl font-black text-gray-900 dark:text-white tabular-nums tracking-tight">
                         {stats?.points || 0}
@@ -87,7 +87,7 @@ export function UserPoints() {
                         <div className="w-10 h-10 rounded-xl bg-white dark:bg-zinc-800 flex items-center justify-center text-gray-500 dark:text-gray-400 border border-[var(--border)] shadow-sm">
                             <Flame className="w-5 h-5" />
                         </div>
-                        <p className="text-[10px] uppercase tracking-[0.15em] font-bold text-gray-500 dark:text-zinc-500">{t.currentStreak}</p>
+                        <p className="text-xs uppercase tracking-[0.15em] font-bold text-gray-500 dark:text-zinc-500">{t.currentStreak}</p>
                     </div>
                     <div className="flex items-baseline gap-2">
                         <p className="text-4xl font-black text-gray-900 dark:text-white tabular-nums tracking-tight">{stats?.currentStreak || 0}</p>
@@ -100,7 +100,7 @@ export function UserPoints() {
                         <div className="w-10 h-10 rounded-xl bg-white dark:bg-zinc-800 flex items-center justify-center text-gray-500 dark:text-gray-400 border border-[var(--border)] shadow-sm">
                             <Calendar className="w-5 h-5" />
                         </div>
-                        <p className="text-[10px] uppercase tracking-[0.15em] font-bold text-gray-500 dark:text-zinc-500">{t.longestStreak}</p>
+                        <p className="text-xs uppercase tracking-[0.15em] font-bold text-gray-500 dark:text-zinc-500">{t.longestStreak}</p>
                     </div>
                     <div className="flex items-baseline gap-2">
                         <p className="text-4xl font-black text-gray-900 dark:text-white tabular-nums tracking-tight">{stats?.longestStreak || 0}</p>
@@ -127,7 +127,7 @@ export function UserPoints() {
                             <div key={record.id} className="flex items-center justify-between p-4 rounded-2xl bg-[var(--background-alt)] border border-[var(--border)] hover:bg-[var(--background)] hover:border-gray-300 dark:hover:border-zinc-800 transition-all group">
                                 <div className="flex flex-col">
                                     <span className="text-sm font-semibold text-gray-900 dark:text-zinc-100 mb-0.5">{record.event}</span>
-                                    <span className="text-[11px] text-gray-500 dark:text-zinc-500 font-medium tabular-nums">
+                                    <span className="text-xs text-gray-500 dark:text-zinc-500 font-medium tabular-nums">
                                         {new Date(record.createdAt).toLocaleDateString(INTL_LOCALE[locale], {
                                             year: 'numeric', month: 'short', day: 'numeric',
                                             hour: '2-digit', minute: '2-digit'
