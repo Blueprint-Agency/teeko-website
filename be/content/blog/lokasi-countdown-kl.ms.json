@@ -4,7 +4,7 @@
   "locale": "ms",
   "status": "PUBLISHED",
   "metaDescription": "Lokasi countdown 2027 di KL: KLCC Park, Bukit Bintang dan KL Tower, apa yang sudah disahkan, dan cara balik ke hotel selepas tengah malam.",
-  "featureImage": null,
+  "featureImage": "/images/blog/covers/klcc-countdown.jpg",
   "translationOf": {
     "locale": "en",
     "slug": "klcc-countdown"
@@ -28,7 +28,7 @@
     },
     {
       "blockType": "paragraph",
-      "content": "<strong>Apa yang sudah disahkan untuk 2026-27?</strong> KL Tower sedang menjual tiket The Countdown Festival: Tower Terrace dari RM50, Sky Terrace RM288 (<a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>). KLCC, Bukit Bintang dan Rapid KL belum membuat pengumuman."
+      "content": "<strong>Apa yang sudah disahkan untuk 2026-27?</strong> The Countdown Festival di KL Tower akan diadakan: Tower Terrace RM100, atau RM50 untuk rakyat Malaysia dengan MyKad, dan Sky Terrace RM288. Kedua-duanya menunjukkan Sold Out pada 2 Disember 2026 (<a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>). KLCC, Bukit Bintang dan Rapid KL belum membuat pengumuman."
     },
     {
       "blockType": "paragraph",
@@ -51,20 +51,38 @@
       "content": "KLCC Park dan Menara Berkembar Petronas"
     },
     {
-      "blockType": "paragraph",
-      "content": "<p>KLCC Park ialah tempat kebanyakan orang KL berkumpul. Acara tahun lepas, Rhythm of KLCC 2026, diadakan di Esplanade KLCC Park dan masuk percuma (<a href=\"https://www.malaymail.com/news/life/2025/12/29/fireworks-festivals-and-free-entry-five-new-years-eve-countdowns-across-klang-valley/203039\">Malay Mail</a>). Ribuan orang datang untuk bunga api dan pertunjukan cahaya pada menara (<a href=\"https://www.malaymail.com/news/malaysia/2026/01/01/from-fireworks-to-prayers-malaysia-rings-in-2026-nationwide/203878\">Malay Mail</a>). Kawasan rumput cepat penuh, jadi sampai sebelum 7 malam (<a href=\"https://www.airasia.com/blog/malaysia/kuala-lumpur/new-year-countdown-in-kl/\">AirAsia</a>).</p>"
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/klcc-countdown/klcc-park.jpg",
+        "alt": "KLCC Park dari atas pada waktu senja, dengan Suria KLCC, kawasan rumput dan kolam",
+        "caption": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:(MYS-Kuala_Lumpur)_KLCC_Park_2025-01-28.jpg\">S5A-0043</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, melalui Wikimedia Commons, saiz diubah"
+      }
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Dua stesen paling dekat dengan taman: KLCC di Laluan LRT Kelana Jaya dan Persiaran KLCC di Laluan MRT Putrajaya. Kedua-duanya dalam senarai stesen yang dibuka lewat oleh Rapid KL tahun lepas (<a href=\"https://www.malaymail.com/news/malaysia/2025/12/26/countdown-convenience-rapid-kl-keeps-trains-and-buses-running-past-midnight-on-dec-31/203328\">Malay Mail</a>).</p>"
+      "content": "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=KLCC%20Park%2C%20Kuala%20Lumpur\">KLCC Park</a> ialah tempat kebanyakan orang KL berkumpul. Acara tahun lepas, Rhythm of KLCC 2026, diadakan di Esplanade KLCC Park dan masuk percuma (<a href=\"https://www.malaymail.com/news/life/2025/12/29/fireworks-festivals-and-free-entry-five-new-years-eve-countdowns-across-klang-valley/203039\">Malay Mail</a>). Ribuan orang datang untuk bunga api dan pertunjukan cahaya pada menara (<a href=\"https://www.malaymail.com/news/malaysia/2026/01/01/from-fireworks-to-prayers-malaysia-rings-in-2026-nationwide/203878\">Malay Mail</a>). Kawasan rumput cepat penuh, jadi sampai sebelum 7 malam (<a href=\"https://www.airasia.com/blog/malaysia/kuala-lumpur/new-year-countdown-in-kl/\">AirAsia</a>)."
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Dua stesen paling dekat dengan taman: KLCC di Laluan LRT Kelana Jaya dan Persiaran KLCC di Laluan MRT Putrajaya. Kedua-duanya dalam senarai stesen Rapid KL yang beroperasi hingga lewat malam tahun lepas (<a href=\"https://www.malaymail.com/news/malaysia/2025/12/26/countdown-convenience-rapid-kl-keeps-trains-and-buses-running-past-midnight-on-dec-31/203328\">Malay Mail</a>).</p>"
     },
     {
       "blockType": "h3",
       "content": "Bukit Bintang dan Pavilion Kuala Lumpur"
     },
     {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/klcc-countdown/pavilion-at-night.jpg",
+        "alt": "Pavilion Kuala Lumpur bercahaya pada waktu malam di Jalan Bukit Bintang, dengan orang ramai di luar",
+        "caption": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:Pavilion_Kuala_Lumpur_at_night_(230127)_01.jpg\">*angys*</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>, melalui Wikimedia Commons, saiz diubah"
+      }
+    },
+    {
       "blockType": "paragraph",
-      "content": "<p>Tahun lepas Bukit Bintang ada pertunjukan sendiri. Visit Malaysia 2026 Countdown Festival berlangsung di luar Pavilion Kuala Lumpur dari 7 malam hingga 12.30 pagi, dengan bunga api, laser, dron dan paparan 3D, dan masuk percuma (<a href=\"https://www.malaysia.travel/events/visit-malaysia-2026-countdown-festival\">Tourism Malaysia</a>). Belum ada pengumuman untuk 31 Disember 2026. Yang sudah diumumkan ialah perarakan Tahun Baru I LITE U 2.0 di Pavilion pada 2 Januari 2027 (<a href=\"https://bernama.com/en/general/news.php?id=2640911\">Bernama</a>).</p>"
+      "content": "<p>Tahun lepas Bukit Bintang ada pertunjukan sendiri. Visit Malaysia 2026 Countdown Festival berlangsung di luar <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Pavilion%20Kuala%20Lumpur\">Pavilion Kuala Lumpur</a> dari 7 malam hingga 12.30 pagi, dengan bunga api, laser, dron dan paparan 3D, dan masuk percuma (<a href=\"https://www.malaysia.travel/events/visit-malaysia-2026-countdown-festival\">Tourism Malaysia</a>). Belum ada pengumuman untuk 31 Disember 2026. Yang sudah diumumkan ialah perarakan Tahun Baru I LITE U 2.0 di Pavilion pada 2 Januari 2027 (<a href=\"https://bernama.com/en/general/news.php?id=2640911\">Bernama</a>).</p>"
     },
     {
       "blockType": "paragraph",
@@ -75,12 +93,29 @@
       "content": "KL Tower: The Countdown Festival"
     },
     {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/klcc-countdown/kl-tower-new-years-eve.jpg",
+        "alt": "KL Tower bercahaya biru dan emas pada 31 Disember 2011",
+        "caption": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:Menara_By_Night_2012.JPG\">Bjørn Christian Tørrissen</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>, melalui Wikimedia Commons, saiz diubah"
+      }
+    },
+    {
       "blockType": "paragraph",
-      "content": "<p>KL Tower menjual tiket The Countdown Festival di kedai dalam talian mereka (<a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>). Tiket Tower Terrace bermula RM50, dengan harga berasingan untuk rakyat Malaysia yang menunjukkan MyKad. Setiap tiket termasuk satu pek parti, baucar bazar RM10 dan akses terhad ke Dek Pemerhatian, ikut siapa sampai dahulu. Masuk dari 6 petang, dan masuk terakhir pada 11 malam (<a href=\"https://www.kualalumpurtower.com/products/tower-terrace\">KL Tower</a>).</p>"
+      "content": "<p>KL Tower menjual tiket The Countdown Festival di kedai dalam talian mereka (<a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>). Tiket Tower Terrace berharga RM100, atau RM50 untuk rakyat Malaysia yang menunjukkan MyKad. Setiap tiket termasuk satu pek parti, baucar bazar RM10 dan akses terhad ke Dek Pemerhatian, ikut siapa sampai dahulu. Masuk dari 6 petang, dan masuk terakhir pada 11 malam (<a href=\"https://www.kualalumpurtower.com/products/tower-terrace\">KL Tower</a>).</p>"
     },
     {
       "blockType": "paragraph",
       "content": "<p>Tiket Sky Terrace berharga RM288. Ia menambah ruang rehat sebelum countdown, makanan ringan dan satu minuman, dengan masuk dari 10 malam (<a href=\"https://www.kualalumpurtower.com/products/countdown-festival-sky-terrace-\">KL Tower</a>). Kedua-dua halaman tiket menunjukkan Sold Out semasa kami semak pada 2 Disember 2026. Semak semula sebelum anda merancang malam anda di KL Tower.</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "Dataran Merdeka dan Saloma Link"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=Dataran%20Merdeka%2C%20Kuala%20Lumpur\">Dataran Merdeka</a>, dataran di bandar lama, sering disenaraikan untuk countdown awam, tetapi AirAsia tidak menemui program yang disahkan di situ sejak beberapa tahun kebelakangan (<a href=\"https://www.airasia.com/blog/malaysia/kuala-lumpur/new-year-countdown-in-kl/\">AirAsia</a>). <a href=\"https://www.google.com/maps/search/?api=1&amp;query=Saloma%20Link%2C%20Kuala%20Lumpur\">Saloma Link</a>, jambatan pejalan kaki antara Kampung Baru dan KLCC, ada pemandangan menara tetapi tiada countdown atau bunga api rasmi (<a href=\"https://www.airasia.com/blog/malaysia/kuala-lumpur/new-year-countdown-in-kl/\">AirAsia</a>). Kedua-duanya percuma. Anggap ia tempat yang lebih tenang untuk menonton, dan semak pengumuman sebelum anda pergi."
     },
     {
       "blockType": "h3",
@@ -92,11 +127,11 @@
     },
     {
       "blockType": "paragraph",
-      "content": "<div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:0.95em\"><thead><tr><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Lokasi</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Apa yang berlaku</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Disahkan untuk 2026-27?</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Kos</th></tr></thead><tbody><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">KLCC Park</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tahun lepas: Rhythm of KLCC 2026, bunga api dan pertunjukan cahaya pada menara</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Belum</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Percuma tahun lepas</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bukit Bintang, Pavilion</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tahun lepas: Visit Malaysia 2026 Countdown Festival, 7 malam hingga 12.30 pagi</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Belum untuk 31 Disember. Perarakan I LITE U 2.0 pada 2 Januari 2027</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Percuma tahun lepas</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">KL Tower</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">The Countdown Festival, masuk 6 petang hingga 11 malam</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Ya. Tiket menunjukkan Sold Out pada 2 Disember</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tower Terrace dari RM50, Sky Terrace RM288</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Hotel dan bar di bumbung</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Makan malam dan parti</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Ikut tempat</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tiket atau perbelanjaan minimum</td></tr></tbody></table></div>"
+      "content": "<div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:0.95em\"><thead><tr><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Lokasi</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Apa yang berlaku</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Disahkan untuk 2026-27?</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Kos</th></tr></thead><tbody><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">KLCC Park</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tahun lepas: Rhythm of KLCC 2026, bunga api dan pertunjukan cahaya pada menara</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Belum</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Percuma tahun lepas</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bukit Bintang, Pavilion</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tahun lepas: Visit Malaysia 2026 Countdown Festival, 7 malam hingga 12.30 pagi</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Belum untuk 31 Disember. Perarakan I LITE U 2.0 pada 2 Januari 2027</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Percuma tahun lepas</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">KL Tower</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">The Countdown Festival, masuk 6 petang hingga 11 malam</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Ya. Kedua-dua tiket menunjukkan Sold Out pada 2 Disember</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tower Terrace RM100 (RM50 dengan MyKad), Sky Terrace RM288</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Dataran Merdeka, Saloma Link</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Countdown awam di dataran; pemandangan menara dari jambatan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tiada program diumumkan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Percuma</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Hotel dan bar di bumbung</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Makan malam dan parti</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Ikut tempat</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tiket atau perbelanjaan minimum</td></tr></tbody></table></div>"
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Sumber: KLCC dari <a href=\"https://www.malaymail.com/news/life/2025/12/29/fireworks-festivals-and-free-entry-five-new-years-eve-countdowns-across-klang-valley/203039\">Malay Mail</a>; Pavilion dari <a href=\"https://www.malaysia.travel/events/visit-malaysia-2026-countdown-festival\">Tourism Malaysia</a> dan <a href=\"https://bernama.com/en/general/news.php?id=2640911\">Bernama</a>; KL Tower dari <a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>; bar di bumbung dari <a href=\"https://www.airasia.com/blog/malaysia/kuala-lumpur/new-year-countdown-in-kl/\">AirAsia</a>. Disemak pada 2 Disember 2026.</p>"
+      "content": "<p>Sumber: KLCC dari <a href=\"https://www.malaymail.com/news/life/2025/12/29/fireworks-festivals-and-free-entry-five-new-years-eve-countdowns-across-klang-valley/203039\">Malay Mail</a>; Pavilion dari <a href=\"https://www.malaysia.travel/events/visit-malaysia-2026-countdown-festival\">Tourism Malaysia</a> dan <a href=\"https://bernama.com/en/general/news.php?id=2640911\">Bernama</a>; KL Tower dari <a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>; Dataran Merdeka, Saloma Link dan bar di bumbung dari <a href=\"https://www.airasia.com/blog/malaysia/kuala-lumpur/new-year-countdown-in-kl/\">AirAsia</a>. Disemak pada 2 Disember 2026.</p>"
     },
     {
       "blockType": "h2",
@@ -116,11 +151,20 @@
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Naik tren untuk balik. Tahun lepas Rapid KL menjalankan tren sehingga 2 pagi pada 1 Januari, dengan tren lebih kerap dari 7.30 malam pada 31 Disember. Senarai itu meliputi stesen berhampiran setiap lokasi countdown: KLCC dan Persiaran KLCC untuk taman, Bukit Bintang dan Hang Tuah di laluan Monorel, serta Pasar Seni dan Masjid Jamek di bandar lama (<a href=\"https://www.malaymail.com/news/malaysia/2025/12/26/countdown-convenience-rapid-kl-keeps-trains-and-buses-running-past-midnight-on-dec-31/203328\">Malay Mail</a>). Kalau waktu tahun ini sama, anda ada dua jam selepas tengah malam untuk sampai ke platform.</p>"
+      "content": "<p>Naik tren untuk balik. Tahun lepas Rapid KL menjalankan tren sehingga 2 pagi pada 1 Januari, dengan tren lebih kerap dari 7.30 malam pada 31 Disember. Senarai itu meliputi stesen berhampiran setiap lokasi countdown: KLCC dan Persiaran KLCC untuk taman, Bukit Bintang dan Hang Tuah di laluan Monorel, serta Pasar Seni dan Masjid Jamek di bandar lama (<a href=\"https://www.malaymail.com/news/malaysia/2025/12/26/countdown-convenience-rapid-kl-keeps-trains-and-buses-running-past-midnight-on-dec-31/203328\">Malay Mail</a>). Kalau waktu tahun ini sama, anda ada dua jam selepas tengah malam untuk sampai ke platform. Hanya 20 stesen rel beroperasi lewat tahun lepas, jadi pastikan stesen hotel anda ada dalam senarai.</p>"
+    },
+    {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/klcc-countdown/klcc-lrt-entrance.jpg",
+        "alt": "Pintu masuk stesen LRT KLCC dari Suria KLCC",
+        "caption": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:KLCC_LRT_Station_Suria_KLCC_entrance_(211031).jpg\">*angys*</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>, melalui Wikimedia Commons, saiz diubah"
+      }
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Jalan raya ialah bahagian yang sukar. Jalan Bukit Bintang ditutup sehingga 2 pagi tahun lepas (<a href=\"https://www.nst.com.my/news/nation/2025/12/1345943/temporary-road-closure-bukit-bintang-i-lite-u-launch\">NST</a>), jadi tiada kereta boleh mengambil anda di jalan itu sendiri. Jalan kaki beberapa jalan menjauhi orang ramai sebelum menempah kereta, dan tetapkan tempat menunggu di situ.</p>"
+      "content": "<p>Jalan raya ialah bahagian yang sukar. Jalan Bukit Bintang ditutup sehingga 2 pagi tahun lepas (<a href=\"https://www.nst.com.my/news/nation/2025/12/1345943/temporary-road-closure-bukit-bintang-i-lite-u-launch\">NST</a>), jadi tiada kereta boleh mengambil anda di jalan itu sendiri. Berjalan beberapa blok menjauhi orang ramai sebelum menempah kereta, dan tetapkan lokasi ambil di situ.</p>"
     },
     {
       "blockType": "paragraph",
@@ -189,7 +233,7 @@
     },
     {
       "blockType": "paragraph",
-      "content": "<p>Tiket Tower Terrace bermula RM50 dan tiket Sky Terrace RM288. Kedua-duanya menunjukkan Sold Out pada 2 Disember 2026 (<a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>).</p>"
+      "content": "<p>Tiket Tower Terrace berharga RM100, atau RM50 untuk rakyat Malaysia dengan MyKad, dan tiket Sky Terrace RM288. Kedua-duanya menunjukkan Sold Out pada 2 Disember 2026 (<a href=\"https://www.kualalumpurtower.com/pages/new-year-eve-s-event\">KL Tower</a>).</p>"
     },
     {
       "blockType": "h2",
