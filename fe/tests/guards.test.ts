@@ -524,6 +524,7 @@ interface ContentPost {
         slug: string;
         locale: string;
         metaDescription?: string;
+        featureImage?: string | null;
         contentBlocks: { blockType: string; content?: string | Record<string, string>; restaurantId?: string }[];
     };
 }
@@ -534,25 +535,54 @@ const CONTENT_POSTS: ContentPost[] = existsSync(CONTENT_DIR)
           .map((n) => ({ file: `be/content/blog/${n}`, data: JSON.parse(readFileSync(join(CONTENT_DIR, n), "utf8")) }))
     : [];
 
-/** The text a visitor reads: title, meta description, headings, paragraph text, cta copy. */
+const stripTags = (html: string) => html.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&");
+
+/** An image block's content: a URL, an object, or that object as a JSON string (as fe/src/lib/blogImage.ts reads it). */
+function imageContent(content: string | Record<string, string>): { url: string; alt: string; caption: string } {
+    let c: Record<string, string> | string = content;
+    if (typeof c === "string" && c.trim().startsWith("{")) {
+        try {
+            c = JSON.parse(c);
+        } catch {
+            // a URL that merely looks like JSON
+        }
+    }
+    if (typeof c === "string") return { url: c.trim(), alt: "", caption: "" };
+    return { url: c.url ?? "", alt: c.alt ?? "", caption: c.caption ?? "" };
+}
+
+/** The text a visitor reads: title, meta description, headings, paragraph text, cta copy, image alt and caption. */
 function visibleText(p: ContentPost): string[] {
     const out = [p.data.title, p.data.metaDescription ?? ""];
     for (const b of p.data.contentBlocks) {
         if (b.blockType === "restaurant" || !b.content) continue;
-        if (typeof b.content === "string") out.push(b.content.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&"));
+        if (b.blockType === "image") {
+            const img = imageContent(b.content);
+            out.push(img.alt, stripTags(img.caption));
+        } else if (typeof b.content === "string") out.push(stripTags(b.content));
         else out.push(b.content.heading ?? "", b.content.subheading ?? "", b.content.buttonText ?? "");
     }
     return out;
 }
 
-/** Every link target: paragraph hrefs and cta urls. */
+/** Every link target: paragraph and caption hrefs, and cta urls. Image sources are checked separately. */
 function links(p: ContentPost): string[] {
     const out: string[] = [];
     for (const b of p.data.contentBlocks) {
         if (b.blockType === "restaurant" || !b.content) continue;
-        if (typeof b.content === "string") {
-            for (const m of b.content.matchAll(/href="([^"]+)"/g)) out.push(m[1].replace(/&amp;/g, "&"));
-        } else if (b.content.url) out.push(b.content.url);
+        const html = b.blockType === "image" ? imageContent(b.content).caption : typeof b.content === "string" ? b.content : "";
+        for (const m of html.matchAll(/href="([^"]+)"/g)) out.push(m[1].replace(/&amp;/g, "&"));
+        if (b.blockType === "cta" && typeof b.content !== "string" && b.content.url) out.push(b.content.url);
+    }
+    return out;
+}
+
+/** Cover and inline image sources. */
+function imageSources(p: ContentPost): string[] {
+    const out = p.data.featureImage ? [p.data.featureImage] : [];
+    for (const b of p.data.contentBlocks) {
+        if (b.blockType !== "image" || !b.content) continue;
+        out.push(imageContent(b.content).url);
     }
     return out;
 }
@@ -572,6 +602,34 @@ test("content files contain no promissory or unverifiable claims", () => {
         }
     }
     assert.deepEqual(bad, [], `Banned claims found:\n${bad.join("\n")}`);
+});
+
+test("corrections.json: well formed, clean copy, and mirrored in the post's content file", () => {
+    // be/content/corrections.json fixes live posts block by block on deploy
+    // (be/src/db/importContent.ts applyCorrections). The new text is published
+    // copy, and the content file must already hold it so the repo matches live.
+    const file = join(FE_ROOT, "..", "be", "content", "corrections.json");
+    if (!existsSync(file)) return;
+    const list = JSON.parse(readFileSync(file, "utf8")) as { locale: string; slug: string; block: string; becomes: string | null }[];
+    const bad: string[] = [];
+    for (const [i, c] of list.entries()) {
+        const id = `corrections.json[${i}] ${c?.locale}/${c?.slug}`;
+        if (!c || !["en", "ms", "zh"].includes(c.locale) || typeof c.slug !== "string" || typeof c.block !== "string" || !(typeof c.becomes === "string" || c.becomes === null)) {
+            bad.push(`${id}  needs { locale, slug, block, becomes: string | null }`);
+            continue;
+        }
+        if (c.becomes !== null) {
+            const text = stripTags(c.becomes);
+            if (/[–—]/.test(text)) bad.push(`${id}  em or en dash in the new text`);
+            for (const { re, why } of BANNED_CLAIMS) if (re.test(text)) bad.push(`${id}  ${re}: ${why}`);
+        }
+        const post = CONTENT_POSTS.find((p) => p.data.locale === c.locale && p.data.slug === c.slug);
+        if (!post) continue;
+        const contents = post.data.contentBlocks.map((b) => (typeof b.content === "string" ? b.content : ""));
+        if (contents.includes(c.block)) bad.push(`${id}  ${post.file} still holds the old block; update it too`);
+        if (c.becomes !== null && !contents.includes(c.becomes)) bad.push(`${id}  ${post.file} does not hold the new block`);
+    }
+    assert.deepEqual(bad, [], `Corrections that are malformed or out of step with the content files:\n${bad.join("\n")}`);
 });
 
 test("content files use no em or en dashes", () => {
@@ -606,6 +664,20 @@ test("content file restaurant cards name a restaurant by id", () => {
     assert.deepEqual(bad, [], `Restaurant cards need a restaurantId and no content of their own:\n${bad.join("\n")}`);
 });
 
+test("content file images exist: local paths are files in fe/public, remote ones are https", () => {
+    // Images live in fe/public/images/blog/ and are served by the frontend.
+    // A credited photo (Creative Commons) carries its credit in the image block's caption.
+    const bad: string[] = [];
+    for (const p of CONTENT_POSTS) {
+        for (const src of imageSources(p)) {
+            if (src.startsWith("/")) {
+                if (!existsSync(join(FE_ROOT, "public", src))) bad.push(`${p.file}  ${src}  (not in fe/public)`);
+            } else if (!src.startsWith("https://")) bad.push(`${p.file}  ${src}  (neither a local path nor https)`);
+        }
+    }
+    assert.deepEqual(bad, [], `Content file images that would not load:\n${bad.join("\n")}`);
+});
+
 test("content file internal links resolve and carry the post's language prefix", async () => {
     // Paragraph HTML is not run through pathFor(), so the author writes the
     // prefix: English links are unprefixed, BM and 中文 links start /ms or /zh.
@@ -621,6 +693,8 @@ test("content file internal links resolve and carry the post's language prefix",
             }
             if (!resolves(u.slice(want.length) || "/", prefixes)) bad.push(`${p.file}  ${u}  (no such route)`);
         }
+        // Place links go to Google Maps itself, not to a data provider's mirror of it.
+        for (const u of links(p).filter((l) => /maps\.firecrawl\.dev/.test(l))) bad.push(`${p.file}  ${u}  (link the Google Maps listing instead)`);
     }
     assert.deepEqual(bad, [], `Content file links that break or drop the reader's language:\n${bad.join("\n")}`);
 });

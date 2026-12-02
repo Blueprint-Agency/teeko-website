@@ -1,0 +1,105 @@
+{
+  "title": "Teeko Ride Roadshow at KLIA2: 7 to 13 December 2026",
+  "slug": "teeko-ride-roadshow-klia2",
+  "locale": "en",
+  "status": "PUBLISHED",
+  "metaDescription": "Meet Teeko at the Teeko Ride roadshow, Level 1, Gateway@klia2, 7 to 13 December 2026. The first 100 new users get 50% off their second ride with TEEKO50.",
+  "featureImage": "/images/blog/covers/teeko-ride-roadshow-klia2.jpg",
+  "contentBlocks": [
+    {
+      "blockType": "paragraph",
+      "content": "<p>Teeko Ride is at KLIA2 from 7 to 13 December 2026. You will find the roadshow on Level 1 of Gateway@klia2, in the KLIA Terminal 2 Transportation Hub. Come and meet Teeko, our mascot, download the app and pick up two roadshow offers: 50% off your second ride for the first 100 new users, and 5% off your next ride for every new sign-up.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "Key details"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<ul><li><strong>When:</strong> 7 to 13 December 2026.</li><li><strong>Where:</strong> Level 1, Gateway@klia2, KLIA Terminal 2 Transportation Hub.</li><li><strong>Who you will meet:</strong> the Teeko Ride team and Teeko, our mascot.</li><li><strong>Codes:</strong> TEEKO50 for 50% off your second ride (first 100 new users) and KLIA2NEXT5 for 5% off your next ride (every new sign-up). Terms and conditions apply.</li></ul>"
+    },
+    {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/teeko-ride-roadshow-klia2/roadshow-poster.jpg",
+        "alt": "Teeko Ride roadshow poster: 50% off your second ride with code TEEKO50 and 5% off your next ride with code KLIA2NEXT5, with QR codes for Google Play and the App Store",
+        "caption": "<p>Scan the QR codes on the poster to download Teeko Ride.</p>"
+      }
+    },
+    {
+      "blockType": "h2",
+      "content": "What is Teeko Ride?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Teeko Ride is an app for airport transfers and city rides. It comes from ttklia, the KLIA2 bus and taxi booking site. You book a ride, watch it arrive on the map and get travel help from Teeko inside the app. Download it on <a href=\"https://play.google.com/store/apps/details?id=com.ttklia.ehailing\">Google Play</a> for Android or the <a href=\"https://apps.apple.com/my/app/teeko-ride/id6770331354\">App Store</a> for iPhone.</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>The app needs data. If you booked a <a href=\"/travel-sim-malaysia\">Teeko travel SIM</a>, collect it at the tour centre in KLIA2 before you book your ride; the exact counter details come with your booking.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "The roadshow offers"
+    },
+    {
+      "blockType": "h3",
+      "content": "50% off your second ride: TEEKO50"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>The first 100 new Teeko Ride users get 50% off their second ride. Sign up, take your first ride, then use code TEEKO50 on the next one: a trip around KL or the ride back to the airport. The code works from 7 December 2026. It is limited to 100 users, so sign up early.</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "5% off your next ride: KLIA2NEXT5"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Every new sign-up gets 5% off a ride to explore KL with code KLIA2NEXT5.</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Terms and conditions apply to both codes. If you have a question about them, ask the Teeko Ride team at the roadshow.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "Meet Teeko"
+    },
+    {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/teeko-ride-roadshow-klia2/teeko-mascot.jpg",
+        "alt": "Teeko, the Teeko Ride mascot, in a straw hat and flower-print shirt, holding a map",
+        "caption": ""
+      }
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Teeko is the friendly robot behind Teeko Ride, with yellow eyes, a big smile and a new outfit for every trip. The same Teeko answers your travel questions in the app. Come down to Level 1 and say hello.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "How to find the roadshow"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>The roadshow is on Level 1 of Gateway@klia2, in the Transportation Hub. That is the same floor as the KLIA2 bus counter. From the arrival hall on Level 2, leave by Door B, walk straight through the Gateway@klia2 shops, turn left after FamilyMart and take the travelator down to Level 1. Our <a href=\"/blog/klia2-bus-station\">walk from arrivals to the bus station</a> shows every turn.</p>"
+    },
+    {
+      "blockType": "cta",
+      "content": {
+        "heading": "Taking the bus or a taxi instead?",
+        "subheading": "ttklia.com sells bus seats and airport taxis from the KLIA2 Transportation Hub, on the same floor as the roadshow. Book before you land and keep the ticket on your phone.",
+        "buttonText": "See rides from KLIA2",
+        "url": "https://ttklia.com/guide/how-to-get-from-klia2?utm_source=teeko&utm_medium=blog&utm_campaign=teeko_ride_roadshow_klia2&utm_content=en"
+      }
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Landing at KLIA2 between 7 and 13 December? Download Teeko Ride on <a href=\"https://play.google.com/store/apps/details?id=com.ttklia.ehailing\">Google Play</a> or the <a href=\"https://apps.apple.com/my/app/teeko-ride/id6770331354\">App Store</a> now, then come to Level 1 and meet Teeko.</p>"
+    }
+  ]
+}
