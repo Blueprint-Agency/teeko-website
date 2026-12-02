@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { RestaurantCard } from "@/components/shared/RestaurantCard";
-import { Search, SlidersHorizontal, Map, MapPin, X, ChevronDown, ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
+import { Search, SlidersHorizontal, MapPin, X, ChevronDown, ChevronLeft, ChevronRight, Loader2 } from "lucide-react";
 import { calculateCombinedRating, calculateCombinedReviewCount } from "@/utils/rating";
 import { API_BASE_URL } from "@/lib/constants";
 
@@ -184,14 +184,6 @@ const RestaurantsPage = ({ initialRestaurants, locations }: RestaurantsPageProps
                                     ))}
                                 </div>
                             </div>
-
-                            {/* Feature: Map View Toggle */}
-                            <div className="bg-gray-900 rounded-xl p-4 text-white relative overflow-hidden group cursor-pointer shadow-lg">
-                                <div className="absolute inset-0 bg-gradient-to-tr from-red-600/20 to-transparent"></div>
-                                <Map className="w-8 h-8 mb-2 text-red-500" />
-                                <h4 className="font-bold text-lg text-white">{t.mapTitle}</h4>
-                                <p className="text-gray-400 text-sm">{t.mapBody}</p>
-                            </div>
                         </div>
                     </div>
 
@@ -300,14 +292,6 @@ const RestaurantsPage = ({ initialRestaurants, locations }: RestaurantsPageProps
                                 selectedId={selectedLocation || "all"}
                                 onSelect={(id) => setSelectedLocation(id === "all" ? null : id)}
                             />
-
-                            {/* Map View Link */}
-                            <div className="bg-gray-900 rounded-xl p-6 text-white relative overflow-hidden group cursor-pointer shadow-lg mt-auto">
-                                <div className="absolute inset-0 bg-gradient-to-tr from-red-600/20 to-transparent"></div>
-                                <Map className="w-8 h-8 mb-2 text-red-500" />
-                                <h4 className="font-bold text-lg text-white">{t.mapTitle}</h4>
-                                <p className="text-gray-400 text-sm">{t.mapBody}</p>
-                            </div>
                         </div>
 
                         <div className="pt-6 border-t border-[var(--border)] mt-6">

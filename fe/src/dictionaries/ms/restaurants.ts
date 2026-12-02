@@ -16,8 +16,6 @@ const restaurants: DictionaryArea<"restaurants"> = {
         location: "Lokasi",
         allLocations: "Semua Lokasi",
         price: "Harga",
-        mapTitle: "Lihat di Peta",
-        mapBody: "Cari restoran berhampiran anda",
         tabAll: "Semua Restoran",
         tabTopRated: "Penilaian Tertinggi",
         tabMostReviewed: "Paling Banyak Ulasan",

@@ -16,8 +16,6 @@ const restaurants: DictionaryArea<"restaurants"> = {
         location: "地点",
         allLocations: "全部地点",
         price: "价格",
-        mapTitle: "在地图上查看",
-        mapBody: "查找您附近的餐厅",
         tabAll: "全部餐厅",
         tabTopRated: "评分最高",
         tabMostReviewed: "评论最多",

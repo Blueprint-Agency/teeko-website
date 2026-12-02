@@ -17,8 +17,6 @@ const restaurants = {
         location: "Location",
         allLocations: "All Locations",
         price: "Price",
-        mapTitle: "View on Map",
-        mapBody: "Explore restaurants near you",
         tabAll: "All Restaurants",
         tabTopRated: "Top Rated",
         tabMostReviewed: "Most Reviewed",
