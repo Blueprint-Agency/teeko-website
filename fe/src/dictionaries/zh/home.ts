@@ -9,7 +9,6 @@ const home: DictionaryArea<"home"> = {
         subtitle: "美食推荐、可在 KLIA2 或 Lalaport BBCC 领取的旅游电话卡，以及实用旅行指南",
         startExploring: "开始探索",
         getApp: "下载 App",
-        goToSlide: "前往第 {n} 张",
         stats: {
             Places: "地点",
             Reviews: "评论",
@@ -61,7 +60,7 @@ const home: DictionaryArea<"home"> = {
         body: "在 Teeko Ride App 预订机场接送或 KL 市内用车，然后在地图上看着车子开到你面前。",
         appStore: "在 App Store 下载 Teeko Ride",
         googlePlay: "在 Google Play 下载 Teeko Ride",
-        screens: "Teeko Ride App 界面：预订巴士或出租车、跟踪司机前往目的地，以及旅游配套",
+        screens: "Teeko Ride App 界面：从 KLIA2 预约网约车、首页服务列表，以及为行程选择车型",
     },
 };
 

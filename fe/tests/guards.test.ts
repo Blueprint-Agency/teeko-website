@@ -165,9 +165,10 @@ test("every hero stat records who supplied it and when", () => {
     }
 });
 
-test("hero stats are rendered from HERO_STATS, not typed into the component", () => {
+// The hero shows no stats since 2026-12-03 (client); the figures stay in
+// HERO_STATS for when they return. Whenever they are shown, they come from there.
+test("hero stats are never typed into the component", () => {
     const hero = load(join(SRC, "components", "sections", "HeroSection.tsx"));
-    assert.ok(hero.text.includes("HERO_STATS"), "HeroSection.tsx must import HERO_STATS");
     for (const stat of biz.HERO_STATS) {
         assert.ok(
             !hero.text.includes(`>${stat.value}<`),

@@ -9,7 +9,6 @@ const home: DictionaryArea<"home"> = {
         subtitle: "Tempat makan, SIM pelancongan untuk diambil di KLIA2 atau Lalaport BBCC, dan panduan untuk perjalanan anda",
         startExploring: "Mula meneroka",
         getApp: "Dapatkan aplikasi",
-        goToSlide: "Pergi ke slaid {n}",
         stats: {
             Places: "Tempat",
             Reviews: "Ulasan",
@@ -61,7 +60,7 @@ const home: DictionaryArea<"home"> = {
         body: "Tempah pengangkutan lapangan terbang atau perjalanan di sekitar KL dalam aplikasi Teeko Ride, kemudian lihat kereta anda tiba di peta.",
         appStore: "Muat turun Teeko Ride di App Store",
         googlePlay: "Dapatkan Teeko Ride di Google Play",
-        screens: "Skrin aplikasi Teeko Ride: tempahan bas atau teksi, mengikuti pemandu ke destinasi anda, dan pakej pelancongan",
+        screens: "Skrin aplikasi Teeko Ride: menempah e-hailing dari KLIA2, skrin utama dengan senarai perkhidmatan, dan memilih kenderaan untuk perjalanan anda",
     },
 };
 

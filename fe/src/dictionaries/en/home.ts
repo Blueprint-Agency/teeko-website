@@ -7,7 +7,6 @@ const home = {
         subtitle: "Places to eat, a travel SIM to collect at KLIA2 or Lalaport BBCC, and guides for your trip",
         startExploring: "Start exploring",
         getApp: "Get the app",
-        goToSlide: "Go to slide {n}",
         // Keyed by the English label in HERO_STATS (lib/business.ts); the figures stay there.
         stats: {
             Places: "Places",
@@ -63,7 +62,7 @@ const home = {
         body: "Book an airport transfer or a ride around KL in the Teeko Ride app, then watch your car arrive on the map.",
         appStore: "Download Teeko Ride on the App Store",
         googlePlay: "Get Teeko Ride on Google Play",
-        screens: "Teeko Ride app screens: booking a bus or taxi, following your driver to your drop-off, and tour packages",
+        screens: "Teeko Ride app screens: booking an e-hailing ride from KLIA2, the home screen with its services, and choosing a vehicle for the trip",
     },
 };
 
