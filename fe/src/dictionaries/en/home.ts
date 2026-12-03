@@ -7,6 +7,7 @@ const home = {
         subtitle: "Places to eat, a travel SIM to collect at KLIA2 or Lalaport BBCC, and guides for your trip",
         startExploring: "Start exploring",
         getApp: "Get the app",
+        goToSlide: "Go to slide {n}",
         // Keyed by the English label in HERO_STATS (lib/business.ts); the figures stay there.
         stats: {
             Places: "Places",

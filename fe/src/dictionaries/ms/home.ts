@@ -9,6 +9,7 @@ const home: DictionaryArea<"home"> = {
         subtitle: "Tempat makan, SIM pelancongan untuk diambil di KLIA2 atau Lalaport BBCC, dan panduan untuk perjalanan anda",
         startExploring: "Mula meneroka",
         getApp: "Dapatkan aplikasi",
+        goToSlide: "Pergi ke slaid {n}",
         stats: {
             Places: "Tempat",
             Reviews: "Ulasan",

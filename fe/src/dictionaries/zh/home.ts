@@ -9,6 +9,7 @@ const home: DictionaryArea<"home"> = {
         subtitle: "美食推荐、可在 KLIA2 或 Lalaport BBCC 领取的旅游电话卡，以及实用旅行指南",
         startExploring: "开始探索",
         getApp: "下载 App",
+        goToSlide: "前往第 {n} 张",
         stats: {
             Places: "地点",
             Reviews: "评论",
