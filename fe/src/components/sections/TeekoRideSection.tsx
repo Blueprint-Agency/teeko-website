@@ -9,7 +9,7 @@ import { TEEKO_RIDE_APP_STORE_URL, TEEKO_RIDE_PLAY_URL } from "@/lib/business";
 const SCREENS: ReadonlyArray<{ src: string; side?: "left" | "right"; main?: boolean }> = [
     { src: "/images/teeko-ride/screen-e-hailing.jpg", side: "left" },
     { src: "/images/teeko-ride/screen-home.jpg", main: true },
-    { src: "/images/teeko-ride/screen-vehicle.jpg", side: "right" },
+    { src: "/images/teeko-ride/screen-vehicle-category.jpg", side: "right" },
 ];
 
 /**
