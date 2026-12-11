@@ -1,0 +1,152 @@
+{
+  "title": "彭亨地图：11个县和从KLIA2搭巴士能到的城镇",
+  "slug": "pahang-map",
+  "locale": "zh",
+  "status": "PUBLISHED",
+  "metaDescription": "彭亨地图：11个县、主要城镇和从KLIA2出发的ttklia巴士站，附车费、发车时间和去Tioman岛的渡轮码头。",
+  "featureImage": "/images/blog/covers/pahang-map-zh.jpg",
+  "translationOf": {
+    "locale": "en",
+    "slug": "pahang-map"
+  },
+  "contentBlocks": [
+    {
+      "blockType": "paragraph",
+      "content": "<p>彭亨地图上，这个马来西亚半岛面积第一的州分为11个县，州首府Kuantan位于东海岸。从KLIA2可以搭ttklia巴士到Awana Genting、Kuantan、Muadzam Shah、Kuala Rompin，以及去Tioman岛的Tanjung Gemok渡轮码头。下面的地图都有标出。</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>彭亨面积35,960平方公里，南中国海海岸线长210公里（<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/pahang-in-brief\">Tourism Pahang, Pahang In Brief</a>，2026年12月11日查阅）。这张地图是我们用公开的边界数据自己绘制的，让你落地前就知道，从<a href=\"/zh/blog/klia2-bus-station\">KLIA2巴士站</a>出发能直达哪些城镇，哪些没有直达路线。</p>"
+    },
+    {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/pahang-map/pahang-map-zh.svg",
+        "alt": "彭亨地图，标出11个县、主要城镇、KLIA2机场和编号的ttklia站点：5个有班次的站（Awana Genting、Kuantan、Muadzam Shah、Kuala Rompin和Tanjung Gemok），另有第2站Temerloh（ttklia有列出，但没有班次），以及从Tanjung Gemok和Mersing Jetty去Tioman岛的渡轮航线",
+        "caption": "地图由Teeko绘制，2026年12月。县界：<a href=\"https://www.geoboundaries.org/\">geoBoundaries</a>，<a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>。城镇位置：© <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap 贡献者</a>。第7站（UMP）未在图上标出，因为ttklia页面没有写明是哪个校区。"
+      }
+    },
+    {
+      "blockType": "h2",
+      "content": "彭亨地图重点"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p><strong>地图上有几个县？</strong>11个，从西北的Cameron Highlands到东南的Rompin。</p><p><strong>州首府在哪里？</strong>Kuantan，在海边，距离Kuala Lumpur约275公里车程（<a href=\"https://www.pahangtourism.org.my/travel-info/transportation\">Tourism Pahang, Transportation</a>）。</p><p><strong>哪些城镇有从KLIA2出发的巴士？</strong>ttklia列出7个彭亨站点。我们在2026年12月11日至17日查看时，其中5个有班次。</p><p><strong>去Tioman岛的渡轮从哪里开？</strong>Rompin县的Tanjung Gemok（Teluk Gading码头），或柔佛州的Mersing。</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "从KLIA2搭巴士能到彭亨哪些城镇？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>ttklia为7个彭亨站点设有路线页面：Awana Genting、Temerloh、Kuantan、Muadzam Shah、Kuala Rompin、Tanjung Gemok和UMP。巴士从KLIA2 Transportation Hub的Level 1出发。我们逐日打开了2026年12月11日至17日每一天的页面，下表是页面上列出的内容。车费已含车站费。</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:0.95em\"><thead><tr><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">编号</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">站点</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">县</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">站点附近</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">ttklia页面显示（2026年12月11日至17日）</th></tr></thead><tbody><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">1</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-awana-genting-highland?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">Awana Genting</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bentong</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Genting Highlands和Awana SkyWay缆车站</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Aerobus：上午10点、下午2点、3点45分、6点。12月12日（星期六）Resorts World Tour加开中午12点15分和下午4点45分。RM36。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">2</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh市区；Kuala Gandah的国家大象保育中心（National Elephant Conservation Centre）</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">ttklia.com上有这条路线，但我们查看的每一天都没有班次。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">3</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-kuantan?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">Kuantan</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">州首府；Teluk Cempedak海滩；更远一些是Cherating和Sungai Lembing</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">12月12日至17日：每天3至5班。Ayu Holidays：上午8点45分、晚上8点45分（RM71）。Airport Express：上午9点15分、下午6点（RM66），15日没有下午6点的班次，17日加开晚上9点45分。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">4</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-muadzam-shah?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">Muadzam Shah</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin县的内陆城镇</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Sanwa Express：上午9点。RM51。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">5</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-kuala-rompin?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">Kuala Rompin</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin县的沿海城镇</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Sanwa Express：上午9点。RM56。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">6</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-tanjung-gemok?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">Tanjung Gemok</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Teluk Gading码头，有渡轮去Tioman岛</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Sanwa Express：上午9点。RM61。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">7</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">UMP</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan或Pekan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Universiti Malaysia Pahang Al-Sultan Abdullah，在Gambang（Kuantan）和Pekan都有校区。页面没有写明是哪个。</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">ttklia.com上有这条路线，但我们查看的每一天都没有班次。</td></tr></tbody></table></div>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>我们查看的每一天，Temerloh和UMP都没有班次，所以不要靠这两条路线安排行程。要去没有可用站点的城镇，可以先搭<a href=\"https://ttklia.com/bus/klia2-to-kl-tbs?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">ttklia去KL TBS的巴士</a>（2026年12月11日、14日和17日车费RM11至RM16），到Kuala Lumpur南部的巴士总站，再在那里查转车去你要去的城镇。去Tioman岛还有第8个选择，柔佛州的Mersing Jetty：<a href=\"https://ttklia.com/bus/klia2-to-mersing-jetty?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">ttklia的Mersing Jetty路线</a>显示Sanwa Express上午9点开，RM61。</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "彭亨有哪11个县？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>彭亨有11个县：Bentong、Bera、Cameron Highlands、Jerantut、Kuantan、Lipis、Maran、Pekan、Raub、Rompin和Temerloh（<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/the-government\">Tourism Pahang, The Government</a>）。其中Bentong、Temerloh、Kuantan和Rompin这4个县有ttklia站点，不过我们查看时Temerloh站没有班次。其余7个县，下表列出怎么去。</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:0.95em\"><thead><tr><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">县</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">主要城镇</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">地图上的地方</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">从KLIA2出发</th></tr></thead><tbody><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bentong</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bentong</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Genting Highlands、Bukit Tinggi、Janda Baik</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">第1站Awana Genting。可看<a href=\"/zh/blog/kl-to-genting-highlands\">去Genting Highlands的交通</a>和<a href=\"/zh/blog/things-to-do-in-genting\">Genting景点</a>。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Raub</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Raub</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Fraser's Hill</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">没有ttklia站点。经KL TBS转车。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Cameron Highlands</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tanah Rata</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">西北角的高原度假区</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">县内没有ttklia站点。可搭<a href=\"https://ttklia.com/bus/klia2-to-ipoh-amanjaya?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">ttklia去Ipoh Amanjaya的巴士</a>，再转车上Tanah Rata，或经KL TBS转车。可看我们的<a href=\"/zh/blog/things-to-do-in-cameron-highlands\">Cameron Highlands攻略</a>。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Lipis</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Lipis</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kenong Rimba；Merapoh，进入Taman Negara的北面入口</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">没有ttklia站点。经KL TBS转车。Kuala Lipis和Merapoh也是KTM东海岸线的车站。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Jerantut</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Jerantut</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Tahan，Taman Negara的入口</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">没有ttklia站点。经KL TBS转车，可看我们的<a href=\"/zh/blog/taman-negara-pahang\">Taman Negara攻略</a>。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Gandah的国家大象保育中心</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">第2站有路线页面，但2026年12月11日至17日没有班次。经KL TBS转车。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Maran</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Maran</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">位于Temerloh和Kuantan之间；有ECRL车站</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">没有ttklia站点。最近有班次的站点是Kuantan（第3站），或经KL TBS转车。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Teluk Cempedak、Cherating、Sungai Lembing</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">第3站。可看<a href=\"/zh/blog/klia2-to-kuantan\">KLIA2到Kuantan</a>和<a href=\"/zh/blog/things-to-do-in-kuantan\">Kuantan景点</a>。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Pekan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Pekan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">皇城；Lake Chini（Tasik Chini）</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">没有ttklia站点。最近有班次的站点是Kuantan（第3站）。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Muadzam Shah、Rompin State Park、Tioman岛</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">第4、5、6站。</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bera</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bandar Bera</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Triang，KTM东海岸线车站</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">没有ttklia站点。经KL TBS转车。</td></tr></tbody></table></div>"
+    },
+    {
+      "blockType": "h2",
+      "content": "彭亨的ECRL车站在哪里？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>东海岸铁路（ECRL）在彭亨有7个车站：Bentong、Temerloh、Maran、Paya Besar、KotaSAS、Kuantan Port City和Cherating（<a href=\"https://www.bernama.com/en/general/news.php?id=2607990\">Bernama，2026年9月16日</a>）。第一阶段（Kuala Lumpur的Gombak ITT至Kota Bharu）于2026年12月12日开始载客（<a href=\"https://www.malaymail.com/news/malaysia/2026/12/03/ready-to-ride-ecrl-opens-ticket-sales-on-dec-5-fares-from-rm125-one-way/245711\">Malay Mail，2026年12月3日</a>）。这条线不经过KLIA2。从机场可以搭KLIA Ekspres或机场巴士到KL Sentral，再转LRT到Gombak；也可以直接搭巴士。我们的<a href=\"/zh/blog/klia2-to-kuantan\">KLIA2到Kuantan交通指南</a>介绍了去东海岸的路线。</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "从KLIA2怎么去Tioman岛？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>每年12月至次年2月，Tanjung Gemok的渡轮可能停航。2023年12月就停航过，预计3月1日恢复，当时只有Mersing的渡轮在开（<a href=\"https://www.nst.com.my/news/nation/2023/12/995756/only-mersing-pulau-tioman-ferry-services-available-commercial-flights\">New Straits Times，2023年12月</a>）。所以先确认渡轮，或改搭上午9点的Sanwa Express去柔佛州的<a href=\"https://ttklia.com/bus/klia2-to-mersing-jetty?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">Mersing Jetty</a>（RM61）。季候风以外的月份可以走Tanjung Gemok：从KLIA2搭上午9点的Sanwa Express（2026年12月11日车费RM61），再转渡轮。Tourism Pahang把这个码头叫Teluk Gading，渡轮航程1.5至2小时，开船时间看潮水和天气（<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/getting-to-pulau-tioman\">Tourism Pahang，2026年2月</a>）。</p>"
+    },
+    {
+      "blockType": "cta",
+      "content": {
+        "heading": "订从KLIA2去彭亨的巴士",
+        "subheading": "Genting、Kuantan、Rompin和Tioman码头。在ttklia.com查看你落地当天的班次和车费。",
+        "buttonText": "查看巴士目的地",
+        "url": "https://ttklia.com/bus/destinations?utm_source=teeko&utm_medium=blog&utm_campaign=pahang_map&utm_content=zh"
+      }
+    },
+    {
+      "blockType": "h2",
+      "content": "关于彭亨的常见问题"
+    },
+    {
+      "blockType": "h3",
+      "content": "彭亨有多大？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>彭亨面积35,960平方公里，是马来西亚半岛面积第一的州，海岸线长210公里（<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/pahang-in-brief\">Tourism Pahang</a>）。</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "彭亨的州首府是哪里？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Kuantan是州首府。Pekan在Kuantan南边的海边，是皇城。</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "彭亨有几个县？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>11个：Bentong、Bera、Cameron Highlands、Jerantut、Kuantan、Lipis、Maran、Pekan、Raub、Rompin和Temerloh。</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "Genting Highlands属于彭亨吗？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Tourism Pahang把Genting Highlands列为彭亨5个高原度假区之一（<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/pahang-in-brief\">Pahang In Brief</a>）。度假区位于彭亨和雪兰莪交界，ttklia的Awana Genting站位于彭亨Bentong县。</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "可以从KLIA2搭巴士去彭亨吗？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>可以。2026年12月中旬，ttklia列出从KLIA2到Awana Genting（RM36）、Kuantan（RM66至RM71）、Muadzam Shah（RM51）、Kuala Rompin（RM56）和Tanjung Gemok（RM61）的巴士。查看<a href=\"https://ttklia.com/bus/destinations?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">全部巴士目的地</a>。</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "Kuantan离Kuala Lumpur多远？"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>公路距离约275公里。从Kuala Lumpur搭长途巴士约4至5小时（<a href=\"https://www.pahangtourism.org.my/travel-info/transportation\">Tourism Pahang</a>）。</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "从KLIA2出发，规划你的彭亨行程"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>先在地图上找到你要去的城镇，再对照表格里的站点编号。去Genting、Kuantan、Rompin或Tioman，先在<a href=\"https://ttklia.com/bus/destinations?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=zh\">ttklia.com</a>查你落地当天的班次，出发前订好座位。想看彭亨其他地方，可以从<a href=\"/zh/blog/things-to-do-in-pahang\">彭亨景点</a>开始。</p>"
+    }
+  ]
+}

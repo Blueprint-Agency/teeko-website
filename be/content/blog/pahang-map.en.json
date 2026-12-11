@@ -1,0 +1,148 @@
+{
+  "title": "Pahang Map: Towns You Can Reach by Bus from KLIA2",
+  "slug": "pahang-map",
+  "locale": "en",
+  "status": "PUBLISHED",
+  "metaDescription": "Pahang map with all 11 districts, the main towns and the ttklia bus stops from KLIA2, with fares, times and the Tioman ferry jetties.",
+  "featureImage": "/images/blog/covers/pahang-map.jpg",
+  "contentBlocks": [
+    {
+      "blockType": "paragraph",
+      "content": "<p>A Pahang map shows Peninsular Malaysia's largest state split into 11 districts, with Kuantan, the state capital, on the east coast. From KLIA2 you can ride a ttklia bus to Awana Genting, Kuantan, Muadzam Shah, Kuala Rompin and the Tioman ferry jetty at Tanjung Gemok. The map below marks them all.</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Pahang covers 35,960 km² and has 210 km of South China Sea coast (<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/pahang-in-brief\">Tourism Pahang, Pahang In Brief</a>, read 11 December 2026). We drew this map ourselves from open boundary data so you can see, before you land, which towns a bus from the <a href=\"/blog/klia2-bus-station\">KLIA2 bus station</a> reaches and which have no direct route.</p>"
+    },
+    {
+      "blockType": "image",
+      "imageSize": "large",
+      "content": {
+        "url": "/images/blog/pahang-map/pahang-map-en.svg",
+        "alt": "Pahang map showing the 11 districts, main towns, KLIA2 airport and the numbered ttklia stops: five with buses (Awana Genting, Kuantan, Muadzam Shah, Kuala Rompin and Tanjung Gemok) plus stop 2, Temerloh, which ttklia lists with no departures, and ferry lines from Tanjung Gemok and Mersing Jetty to Tioman Island",
+        "caption": "Map by Teeko, December 2026. District boundaries: <a href=\"https://www.geoboundaries.org/\">geoBoundaries</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>. Town positions: © <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a>. Stop 7 (UMP) is not plotted because its ttklia page does not name the campus."
+      }
+    },
+    {
+      "blockType": "h2",
+      "content": "Key facts on the Pahang map"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p><strong>How many districts are on the map?</strong> Eleven, from Cameron Highlands in the north-west to Rompin in the south-east.</p><p><strong>Where is the capital?</strong> Kuantan, on the coast, about 275 km by road from Kuala Lumpur (<a href=\"https://www.pahangtourism.org.my/travel-info/transportation\">Tourism Pahang, Transportation</a>).</p><p><strong>Which towns have a bus from KLIA2?</strong> ttklia lists seven Pahang stops. Five of them showed departures when we checked from 11 to 17 December 2026.</p><p><strong>Where do Tioman ferries leave from?</strong> Tanjung Gemok (Teluk Gading jetty) in Rompin district, or Mersing in Johor.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "Which Pahang towns can you reach by bus from KLIA2?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Seven Pahang stops have a ttklia route page: Awana Genting, Temerloh, Kuantan, Muadzam Shah, Kuala Rompin, Tanjung Gemok and UMP. Buses leave from the KLIA2 Transportation Hub, Level 1. We opened each page for every date from 11 to 17 December 2026, and the table shows what it listed. Fares include the terminal fee.</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:0.95em\"><thead><tr><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">No.</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Stop</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">District</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Near the stop</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">What the ttklia page showed, 11 to 17 Dec 2026</th></tr></thead><tbody><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">1</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-awana-genting-highland?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">Awana Genting</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bentong</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Genting Highlands and the Awana SkyWay cable car station</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Aerobus at 10am, 2pm, 3.45pm and 6pm. Resorts World Tour added 12.15pm and 4.45pm on Saturday 12 December. RM36.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">2</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh town; the National Elephant Conservation Centre at Kuala Gandah</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Listed on ttklia.com, no departures shown on any date checked.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">3</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-kuantan?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">Kuantan</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">The state capital; Teluk Cempedak beach; Cherating and Sungai Lembing further out</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">12 to 17 Dec: three to five buses a day. Ayu Holidays at 8.45am and 8.45pm (RM71). Airport Express at 9.15am and 6pm (RM66), with no 6pm on 15 Dec and an extra 9.45pm on 17 Dec.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">4</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-muadzam-shah?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">Muadzam Shah</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">The inland town of Rompin district</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Sanwa Express at 9am. RM51.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">5</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-kuala-rompin?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">Kuala Rompin</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">The coastal town of Rompin district</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Sanwa Express at 9am. RM56.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">6</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\"><a href=\"https://ttklia.com/bus/klia2-to-tanjung-gemok?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">Tanjung Gemok</a></td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Teluk Gading jetty, ferries to Tioman Island</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Sanwa Express at 9am. RM61.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">7</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">UMP</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan or Pekan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Universiti Malaysia Pahang Al-Sultan Abdullah, which has campuses at Gambang (Kuantan) and Pekan. The page does not say which.</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Listed on ttklia.com, no departures shown on any date checked.</td></tr></tbody></table></div>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Temerloh and UMP showed no departures on any date we checked, so do not plan around them. For a town with no working stop, take the <a href=\"https://ttklia.com/bus/klia2-to-kl-tbs?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">ttklia bus to KL TBS</a> (RM11 to RM16 on 11, 14 and 17 December 2026), Kuala Lumpur's southern bus terminal, and check the onward bus to your town there. Mersing Jetty in Johor is an eighth option for Tioman: the <a href=\"https://ttklia.com/bus/klia2-to-mersing-jetty?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">ttklia Mersing Jetty route</a> showed Sanwa Express at 9am for RM61.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "What are the 11 districts of Pahang?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Pahang has 11 districts: Bentong, Bera, Cameron Highlands, Jerantut, Kuantan, Lipis, Maran, Pekan, Raub, Rompin and Temerloh (<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/the-government\">Tourism Pahang, The Government</a>). Four of them, Bentong, Temerloh, Kuantan and Rompin, have a ttklia stop, though Temerloh's showed no departures. For the other seven, the table shows how to get there.</p>"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<div style=\"overflow-x:auto\"><table style=\"border-collapse:collapse;width:100%;font-size:0.95em\"><thead><tr><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">District</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">Main town</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">On the map</th><th style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top;font-weight:700\">From KLIA2</th></tr></thead><tbody><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bentong</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bentong</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Genting Highlands, Bukit Tinggi, Janda Baik</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Stop 1, Awana Genting. Read <a href=\"/blog/kl-to-genting-highlands\">getting to Genting Highlands</a> and <a href=\"/blog/things-to-do-in-genting\">things to do in Genting</a>.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Raub</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Raub</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Fraser's Hill</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop. Go via KL TBS.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Cameron Highlands</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Tanah Rata</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Hill resort in the north-west corner</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop in the district. Take the <a href=\"https://ttklia.com/bus/klia2-to-ipoh-amanjaya?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">ttklia bus to Ipoh Amanjaya</a> and a bus up to Tanah Rata, or go via KL TBS. See our <a href=\"/blog/things-to-do-in-cameron-highlands\">Cameron Highlands guide</a>.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Lipis</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Lipis</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kenong Rimba; Merapoh, the northern way into Taman Negara</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop. Go via KL TBS. Kuala Lipis and Merapoh are also stations on the KTM East Coast Line.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Jerantut</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Jerantut</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Tahan, the entry point to Taman Negara</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop. Go via KL TBS and see our <a href=\"/blog/taman-negara-pahang\">Taman Negara guide</a>.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Temerloh</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">National Elephant Conservation Centre at Kuala Gandah</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Stop 2 is listed, but showed no departures 11 to 17 December 2026. Go via KL TBS.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Maran</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Maran</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Between Temerloh and Kuantan; an ECRL station</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop. Kuantan (stop 3) is the nearest stop with buses, or go via KL TBS.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuantan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Teluk Cempedak, Cherating, Sungai Lembing</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Stop 3. Read <a href=\"/blog/klia2-to-kuantan\">KLIA2 to Kuantan</a> and <a href=\"/blog/things-to-do-in-kuantan\">things to do in Kuantan</a>.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Pekan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Pekan</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">The royal town; Lake Chini</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop. Kuantan (stop 3) is the nearest stop with buses.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Kuala Rompin</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Muadzam Shah, Rompin State Park, Tioman Island</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Stops 4, 5 and 6.</td></tr><tr><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bera</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Bandar Bera</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">Triang, a station on the KTM East Coast Line</td><td style=\"border:1px solid rgba(127,127,127,.35);padding:8px 10px;text-align:left;vertical-align:top\">No ttklia stop. Go via KL TBS.</td></tr></tbody></table></div>"
+    },
+    {
+      "blockType": "h2",
+      "content": "Where are the ECRL stations in Pahang?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>The East Coast Rail Link has seven stations in Pahang: Bentong, Temerloh, Maran, Paya Besar, KotaSAS, Kuantan Port City and Cherating (<a href=\"https://www.bernama.com/en/general/news.php?id=2607990\">Bernama, 16 September 2026</a>). Passenger service on Phase 1, from Gombak ITT in Kuala Lumpur to Kota Bharu, starts on 12 December 2026 (<a href=\"https://www.malaymail.com/news/malaysia/2026/12/03/ready-to-ride-ecrl-opens-ticket-sales-on-dec-5-fares-from-rm125-one-way/245711\">Malay Mail, 3 December 2026</a>). The line does not reach KLIA2. From the airport, take the KLIA Ekspres or the airport bus to KL Sentral and the LRT to Gombak, or take a bus. Our <a href=\"/blog/klia2-to-kuantan\">KLIA2 to Kuantan guide</a> covers the route to the coast.</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "How do you get to Tioman Island from KLIA2?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>From December to February, Tanjung Gemok ferries can be suspended (they were in December 2023, with sailings due back on 1 March, while only the Mersing ferries ran: <a href=\"https://www.nst.com.my/news/nation/2023/12/995756/only-mersing-pulau-tioman-ferry-services-available-commercial-flights\">New Straits Times, December 2023</a>), so check the ferry first, or take the 9am Sanwa Express to <a href=\"https://ttklia.com/bus/klia2-to-mersing-jetty?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">Mersing Jetty</a> in Johor (RM61). Outside the monsoon, Tanjung Gemok works: take the 9am Sanwa Express from KLIA2 (RM61 on 11 December 2026), then a ferry. Tourism Pahang calls the jetty Teluk Gading and puts the crossing at 1.5 to 2 hours, with departures set by tide and weather (<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/getting-to-pulau-tioman\">Tourism Pahang, February 2026</a>).</p>"
+    },
+    {
+      "blockType": "cta",
+      "content": {
+        "heading": "Book your bus from KLIA2 to Pahang",
+        "subheading": "Genting, Kuantan, Rompin and the Tioman jetty. See the times and fares for the day you land on ttklia.com.",
+        "buttonText": "See bus destinations",
+        "url": "https://ttklia.com/bus/destinations?utm_source=teeko&utm_medium=blog&utm_campaign=pahang_map&utm_content=en"
+      }
+    },
+    {
+      "blockType": "h2",
+      "content": "Frequently asked questions about Pahang"
+    },
+    {
+      "blockType": "h3",
+      "content": "How big is Pahang?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Pahang covers 35,960 km², the largest state in Peninsular Malaysia, with 210 km of coastline (<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/pahang-in-brief\">Tourism Pahang</a>).</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "What is the capital of Pahang?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Kuantan is the state capital. Pekan, south of Kuantan on the coast, is the royal town.</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "How many districts does Pahang have?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Eleven: Bentong, Bera, Cameron Highlands, Jerantut, Kuantan, Lipis, Maran, Pekan, Raub, Rompin and Temerloh.</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "Is Genting Highlands in Pahang?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Tourism Pahang counts Genting Highlands among the state's five hill resorts (<a href=\"https://www.pahangtourism.org.my/travel-info/travellers-essentials/pahang-in-brief\">Pahang In Brief</a>). The resort sits on the border with Selangor, and ttklia's Awana Genting stop is in Bentong district, Pahang.</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "Can I take a bus from KLIA2 to Pahang?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Yes. In mid-December 2026 ttklia listed buses from KLIA2 to Awana Genting (RM36), Kuantan (RM66 to RM71), Muadzam Shah (RM51), Kuala Rompin (RM56) and Tanjung Gemok (RM61). See <a href=\"https://ttklia.com/bus/destinations?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">all bus destinations</a>.</p>"
+    },
+    {
+      "blockType": "h3",
+      "content": "How far is Kuantan from Kuala Lumpur?"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>About 275 km by road. Express buses from Kuala Lumpur take about 4 to 5 hours (<a href=\"https://www.pahangtourism.org.my/travel-info/transportation\">Tourism Pahang</a>).</p>"
+    },
+    {
+      "blockType": "h2",
+      "content": "Plan your Pahang trip from KLIA2"
+    },
+    {
+      "blockType": "paragraph",
+      "content": "<p>Find your town on the map, then match it to a stop number in the table. For Genting, Kuantan, Rompin or Tioman, check the date you land on <a href=\"https://ttklia.com/bus/destinations?utm_source=teeko&amp;utm_medium=blog&amp;utm_campaign=pahang_map&amp;utm_content=en\">ttklia.com</a> and book your seat before you fly. For ideas across the rest of the state, start with <a href=\"/blog/things-to-do-in-pahang\">things to do in Pahang</a>.</p>"
+    }
+  ]
+}
